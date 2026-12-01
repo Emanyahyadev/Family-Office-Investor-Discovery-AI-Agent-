@@ -23350,6 +23350,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:although a single family office|geo:?",
+  "name": "Although a single Family Office",
+  "payload": {
+   "dedup_key": "name:although a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office: What It Is, Structure & Costs | Simple"
+   },
+   "identifiers": {},
+   "name": "Although a single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office: What It Is, Structure & Costs | Simple"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://andsimple.co/guides/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:although each family office|geo:?",
   "name": "Although each Family Office",
   "payload": {
@@ -24612,6 +24635,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:are key roles within a multi family office|geo:?",
+  "name": "are the key roles within a multi Family Office",
+  "payload": {
+   "dedup_key": "name:are key roles within a multi family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Multi Family Office Structure Explained: Roles, Governance & Best Practices"
+   },
+   "identifiers": {},
+   "name": "are the key roles within a multi Family Office",
+   "raw": {
+    "query": "\"multi family office\" advisor",
+    "title": "Multi Family Office Structure Explained: Roles, Governance & Best Practices"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://docs.familiarize.com/family-office/multi-family-office-structure"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:are main types of family office|geo:?",
   "name": "are the main types of Family Office",
   "payload": {
@@ -25394,6 +25440,29 @@
    "source_url": "https://haranfamilyoffice.com/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:at its core a single family office|geo:?",
+  "name": "At its core a single Family Office",
+  "payload": {
+   "dedup_key": "name:at its core a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What is a single family office? — HAWK Family Office"
+   },
+   "identifiers": {},
+   "name": "At its core a single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "What is a single family office? — HAWK Family Office"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.hawkfo.com/insights-what-is-a-single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:at matter family office|geo:?",
@@ -26254,6 +26323,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:ballmer group is a major player in family office|geo:?",
+  "name": "Ballmer Group is a major player in the Family Office",
+  "payload": {
+   "dedup_key": "name:ballmer group is a major player in family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Download the List: The Top 100 Family Offices and Their Strategic Investments | M Accelerator"
+   },
+   "identifiers": {},
+   "name": "Ballmer Group is a major player in the Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "Download the List: The Top 100 Family Offices and Their Strategic Investments | M Accelerator"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://maccelerator.la/en/blog/investments/unveiling-the-power-players-the-top-100-family-offices-and-their-strategic-investments"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:ballmer group|geo:?",
   "name": "Ballmer Group",
   "payload": {
@@ -26513,6 +26605,29 @@
    "source_url": "https://www.bbh.com/us/en/insights/capital-partners-insights/seven-considerations-before-creating-a-family-office.html"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:bbr partners is a multi family office|geo:?",
+  "name": "BBR Partners is a multi Family Office",
+  "payload": {
+   "dedup_key": "name:bbr partners is a multi family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "10 family offices that file 13F reports (2026) | YedaBase"
+   },
+   "identifiers": {},
+   "name": "BBR Partners is a multi Family Office",
+   "raw": {
+    "query": "\"family office\" 13F filer",
+    "title": "10 family offices that file 13F reports (2026) | YedaBase"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://yedabase.com/blog/family-offices-that-file-13f"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:bcg makes a related distinction between a family office|geo:?",
@@ -27323,6 +27438,29 @@
    "source_url": "https://pulse2.com/evertern-wealth-2-4-billion-advisory-team-launches-independent-family-office-firm-in-florida/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:billion family office|geo:?",
+  "name": "Billion Family Office",
+  "payload": {
+   "dedup_key": "name:billion family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "$250 Billion Family Office Founder on Wealth Preservation, Taxes, and Building Wealth"
+   },
+   "identifiers": {},
+   "name": "Billion Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "$250 Billion Family Office Founder on Wealth Preservation, Taxes, and Building Wealth"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.youtube.com/watch?v=QDcDBGMiDtQ"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:billionaire ray dalio unveils family office|geo:?",
@@ -30828,6 +30966,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:cleveland firm provides a full suite of family office|geo:?",
+  "name": "Cleveland. The firm provides a full suite of Family Office",
+  "payload": {
+   "dedup_key": "name:cleveland firm provides a full suite of family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "identifiers": {},
+   "name": "Cleveland. The firm provides a full suite of Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.fintrx.com/blog/top-viewed-family-office-profiles-on-fintrx-q1-2025-insights"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:client real estate advisory family office|geo:?",
   "name": "Client & Real Estate Advisory Family Office",
   "payload": {
@@ -33181,6 +33342,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:decision making handled in a multi family office|geo:?",
+  "name": "decision-making handled in a multi Family Office",
+  "payload": {
+   "dedup_key": "name:decision making handled in a multi family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Multi Family Office Structure Explained: Roles, Governance & Best Practices"
+   },
+   "identifiers": {},
+   "name": "decision-making handled in a multi Family Office",
+   "raw": {
+    "query": "\"multi family office\" advisor",
+    "title": "Multi Family Office Structure Explained: Roles, Governance & Best Practices"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://docs.familiarize.com/family-office/multi-family-office-structure"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:decision making over half of family office|geo:?",
   "name": "DECISION-MAKING Over half of Family Office",
   "payload": {
@@ -34605,6 +34789,29 @@
    "source_url": "https://www.openvc.app/investor-lists/family-offices"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:do you start a single family office|geo:?",
+  "name": "do you start a single Family Office",
+  "payload": {
+   "dedup_key": "name:do you start a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What Is a Single Family Office? Definition, Setup & Costs | TFOA"
+   },
+   "identifiers": {},
+   "name": "do you start a single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "What Is a Single Family Office? Definition, Setup & Costs | TFOA"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://tfoa.info/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:document structure of european family office|geo:?",
@@ -36513,6 +36720,29 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:eric schmidt family office|geo:?",
+  "name": "Eric Schmidt Family Office",
+  "payload": {
+   "dedup_key": "name:eric schmidt family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "identifiers": {},
+   "name": "Eric Schmidt Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.fintrx.com/blog/top-viewed-family-office-profiles-on-fintrx-q1-2025-insights"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:esg or impact investing factor into your family office|geo:?",
   "name": "ESG or impact investing factor into your Family Office",
   "payload": {
@@ -38173,6 +38403,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:families set up a single family office|geo:?",
+  "name": "Families Set Up a Single Family Office",
+  "payload": {
+   "dedup_key": "name:families set up a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office: Meaning, Purpose, Structure, Investment Options & More"
+   },
+   "identifiers": {},
+   "name": "Families Set Up a Single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office: Meaning, Purpose, Structure, Investment Options & More"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.equirus.com/wealth/glossary/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:families typically move toward a dedicated family office|geo:?",
   "name": "Families typically move toward a dedicated Family Office",
   "payload": {
@@ -38499,6 +38752,29 @@
    "source_url": "https://www.linkedin.com/in/richardjwolkowitz"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:family office ai a single family office|geo:?",
+  "name": "Family Office AI A single Family Office",
+  "payload": {
+   "dedup_key": "name:family office ai a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office (SFO) | Family Office AI"
+   },
+   "identifiers": {},
+   "name": "Family Office AI A single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office (SFO) | Family Office AI"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://buildafamilyoffice.com/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:family office association linkedin at family office|geo:?",
@@ -40425,6 +40701,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:firm is launched family office|geo:?",
+  "name": "Firm Is Launched Family Office",
+  "payload": {
+   "dedup_key": "name:firm is launched family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "New US Family Office Firm Is Launched"
+   },
+   "identifiers": {},
+   "name": "Firm Is Launched Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "New US Family Office Firm Is Launched"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.wealthbriefing.com/html/article.php/New-US-Family-Office-Firm-Is-Launched"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:firm is launched new us family office|geo:?",
   "name": "Firm Is Launched New US Family Office",
   "payload": {
@@ -41666,6 +41965,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:fortmuller family founded fortmuller family office|geo:?",
+  "name": "Fortmuller family founded the Fortmuller Family Office",
+  "payload": {
+   "dedup_key": "name:fortmuller family founded fortmuller family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Guide"
+   },
+   "identifiers": {},
+   "name": "Fortmuller family founded the Fortmuller Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Family Office Guide"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://family.dk/wp-content/uploads/2024/11/Bloomberg-FBN-Family-Office-guide-2024.pdf"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:foundation and founder of private investment family office|geo:?",
   "name": "Foundation and founder of private investment Family Office",
   "payload": {
@@ -42311,6 +42633,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:full service single family office|geo:?",
+  "name": "full-service single Family Office",
+  "payload": {
+   "dedup_key": "name:full service single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What Is a Single Family Office? Definition, Setup & Costs | TFOA"
+   },
+   "identifiers": {},
+   "name": "full-service single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "What Is a Single Family Office? Definition, Setup & Costs | TFOA"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://tfoa.info/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:fully integrated family office|geo:?",
   "name": "fully integrated Family Office",
   "payload": {
@@ -42333,6 +42678,29 @@
    "source_url": "https://cfb.unisg.ch/fileadmin/user_upload/HSG_ROOT/Institut_CFB/Forschung/Hauptforschungsgebiete/Governance_in_Familienunternehmen/2021_CS_White_Paper_The_Way_Forward_for_Family_Offices_englisch.pdf"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:functions of single family office|geo:?",
+  "name": "Functions of Single Family Office",
+  "payload": {
+   "dedup_key": "name:functions of single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office: Meaning, Purpose, Structure, Investment Options & More"
+   },
+   "identifiers": {},
+   "name": "Functions of Single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office: Meaning, Purpose, Structure, Investment Options & More"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.equirus.com/wealth/glossary/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:fund management is a global asset manager and family office|geo:?",
@@ -42665,6 +43033,29 @@
    "source_url": "https://geffenventures.com/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:geller family office|geo:?",
+  "name": "Geller Family Office",
+  "payload": {
+   "dedup_key": "name:geller family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Family Office NYC - Private Wealth Management Directory"
+   },
+   "identifiers": {},
+   "name": "Geller Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Family Office NYC - Private Wealth Management Directory"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://familyofficesnyc.com"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:general counsel for aragon family office|geo:?",
@@ -44357,6 +44748,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:hawk family office|geo:?",
+  "name": "HAWK Family Office",
+  "payload": {
+   "dedup_key": "name:hawk family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What is a single family office? — HAWK Family Office"
+   },
+   "identifiers": {},
+   "name": "HAWK Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "What is a single family office? — HAWK Family Office"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.hawkfo.com/insights-what-is-a-single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:he also provides integrated family office|geo:?",
   "name": "He also provides integrated Family Office",
   "payload": {
@@ -44666,6 +45080,29 @@
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:high functioning single family office|geo:?",
+  "name": "high-functioning single Family Office",
+  "payload": {
+   "dedup_key": "name:high functioning single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office: Definition, Structure & Benefits 2026 | Asora"
+   },
+   "identifiers": {},
+   "name": "high-functioning single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office: Definition, Structure & Benefits 2026 | Asora"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://blog.asora.com/what-is-a-family-office"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:high net worth family office|geo:?",
@@ -45305,6 +45742,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:homepage pelican family office|geo:?",
+  "name": "Homepage - Pelican Family Office",
+  "payload": {
+   "dedup_key": "name:homepage pelican family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Homepage - Pelican Family Office"
+   },
+   "identifiers": {},
+   "name": "Homepage - Pelican Family Office",
+   "raw": {
+    "query": "\"multi family office\" advisor",
+    "title": "Homepage - Pelican Family Office"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://pelicanfo.com"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:homsher family office|geo:?",
   "name": "Homsher Family Office",
   "payload": {
@@ -45661,6 +46121,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:huillinco family office|geo:?",
+  "name": "Huillinco Family Office",
+  "payload": {
+   "dedup_key": "name:huillinco family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Guide"
+   },
+   "identifiers": {},
+   "name": "Huillinco Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Family Office Guide"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://family.dk/wp-content/uploads/2024/11/Bloomberg-FBN-Family-Office-guide-2024.pdf"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:hunt family office|geo:?",
   "name": "Hunt Family Office",
   "payload": {
@@ -45851,6 +46334,29 @@
    "source_url": "https://thefopro.com/building-a-sustainable-family-office/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:i d had my own family office|geo:?",
+  "name": "I'd had my own Family Office",
+  "payload": {
+   "dedup_key": "name:i d had my own family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "$250 Billion Family Office Founder on Wealth Preservation, Taxes, and Building Wealth"
+   },
+   "identifiers": {},
+   "name": "I'd had my own Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "$250 Billion Family Office Founder on Wealth Preservation, Taxes, and Building Wealth"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.youtube.com/watch?v=QDcDBGMiDtQ"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:i define what makes a family office|geo:?",
@@ -47304,6 +47810,29 @@
    "source_url": "https://www.bbh.com/us/en/insights/capital-partners-insights/seven-considerations-before-creating-a-family-office.html"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:in some cases a single family office|geo:?",
+  "name": "In some cases a single Family Office",
+  "payload": {
+   "dedup_key": "name:in some cases a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office: What It Is, Structure & Costs | Simple"
+   },
+   "identifiers": {},
+   "name": "In some cases a single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office: What It Is, Structure & Costs | Simple"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://andsimple.co/guides/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:in terms of our single vs multi family office|geo:?",
@@ -48786,6 +49315,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:investments strategies for long term wealth a family office|geo:?",
+  "name": "Investments Strategies For Long Term Wealth A Family Office",
+  "payload": {
+   "dedup_key": "name:investments strategies for long term wealth a family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "10 Family Office Investments Strategies For Long Term Wealth"
+   },
+   "identifiers": {},
+   "name": "Investments Strategies For Long Term Wealth A Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "10 Family Office Investments Strategies For Long Term Wealth"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://smartparentguides.com/family-office-investments-strategies"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:investor relations for outside investors family office|geo:?",
   "name": "Investor Relations for Outside Co-Investors Family Office",
   "payload": {
@@ -48928,6 +49480,29 @@
    "source_url": "https://www.fintrx.com/data/family-office-direct-investments"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:is private investment arm of kidd family office|geo:?",
+  "name": "LLC is the private investment arm of the Kidd Family Office",
+  "payload": {
+   "dedup_key": "name:is private investment arm of kidd family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Top Family Offices with Recent Private M&A Activity"
+   },
+   "identifiers": {},
+   "name": "LLC is the private investment arm of the Kidd Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "Top Family Offices with Recent Private M&A Activity"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.axial.net/forum/companies/family-offices"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:istcapital is a family office|geo:?",
@@ -49168,6 +49743,29 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:it positions itself as an outsourced family office|geo:?",
+  "name": "It positions itself as an outsourced Family Office",
+  "payload": {
+   "dedup_key": "name:it positions itself as an outsourced family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "10 family offices that file 13F reports (2026) | YedaBase"
+   },
+   "identifiers": {},
+   "name": "It positions itself as an outsourced Family Office",
+   "raw": {
+    "query": "\"family office\" 13F filer",
+    "title": "10 family offices that file 13F reports (2026) | YedaBase"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://yedabase.com/blog/family-offices-that-file-13f"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:it really is and i think as a family office|geo:?",
   "name": "It really is. And I think as a Family Office",
   "payload": {
@@ -49237,6 +49835,29 @@
    "source_url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-practice/article-so-you-want-to-run-a-multi-family-office/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:italy starts to emerge as a centre for family office|geo:?",
+  "name": "Italy starts to emerge as a centre for Family Office",
+  "payload": {
+   "dedup_key": "name:italy starts to emerge as a centre for family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Italy starts to emerge as a centre for family office activity | Family Capital"
+   },
+   "identifiers": {},
+   "name": "Italy starts to emerge as a centre for Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Italy starts to emerge as a centre for family office activity | Family Capital"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.famcap.com/2017/04/italy-starts-to-emerge-as-a-centre-for-family-office-activity"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:its founder established this family office|geo:?",
@@ -49429,6 +50050,29 @@
    "source_url": "https://www.stengerfamilyoffice.com/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:jasper ridge partners is a multi family office|geo:?",
+  "name": "Jasper Ridge Partners is a multi Family Office",
+  "payload": {
+   "dedup_key": "name:jasper ridge partners is a multi family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "10 family offices that file 13F reports (2026) | YedaBase"
+   },
+   "identifiers": {},
+   "name": "Jasper Ridge Partners is a multi Family Office",
+   "raw": {
+    "query": "\"family office\" 13F filer",
+    "title": "10 family offices that file 13F reports (2026) | YedaBase"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://yedabase.com/blog/family-offices-that-file-13f"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:jaw family office|geo:?",
@@ -50169,6 +50813,52 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:key characteristics of family office|geo:?",
+  "name": "Key Characteristics of Family Office",
+  "payload": {
+   "dedup_key": "name:key characteristics of family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "https://guideforinvestment.com/what-is-family-office-investing/"
+   },
+   "identifiers": {},
+   "name": "Key Characteristics of Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "https://guideforinvestment.com/what-is-family-office-investing/"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://guideforinvestment.com/what-is-family-office-investing"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:key components of a multi family office|geo:?",
+  "name": "Key Components of a Multi Family Office",
+  "payload": {
+   "dedup_key": "name:key components of a multi family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Multi Family Office Structure Explained: Roles, Governance & Best Practices"
+   },
+   "identifiers": {},
+   "name": "Key Components of a Multi Family Office",
+   "raw": {
+    "query": "\"multi family office\" advisor",
+    "title": "Multi Family Office Structure Explained: Roles, Governance & Best Practices"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://docs.familiarize.com/family-office/multi-family-office-structure"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:key considerations for working with a family office|geo:?",
   "name": "Key Considerations for Working With a Family Office",
   "payload": {
@@ -50211,6 +50901,29 @@
    },
    "source_class": "Web search (Tavily)",
    "source_url": "https://asora.com/blog/how-to-choose-a-family-office-advisor"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:key functions of a single family office|geo:?",
+  "name": "Key Functions of a Single Family Office",
+  "payload": {
+   "dedup_key": "name:key functions of a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office: Structure, Functions and Wealth Management Strategy"
+   },
+   "identifiers": {},
+   "name": "Key Functions of a Single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office: Structure, Functions and Wealth Management Strategy"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://antaras-group.ch/https-antaras-group-ch-blog-single-family-office-2"
   },
   "source_class": "Web search (Tavily)"
  },
@@ -52523,6 +53236,29 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:list patriarch partners is a family office|geo:?",
+  "name": "List Patriarch Partners is a Family Office",
+  "payload": {
+   "dedup_key": "name:list patriarch partners is a family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Top Family Office List"
+   },
+   "identifiers": {},
+   "name": "List Patriarch Partners is a Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "Top Family Office List"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://familyofficelist.com/lists/top-family-office-list"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:llcs and family office|geo:?",
   "name": "LLCs and the Family Office",
   "payload": {
@@ -53426,6 +54162,29 @@
    "source_url": "https://www.familyoffice.com/family-office-quick-guide"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:make schwab advisor family office|geo:?",
+  "name": "Make Schwab Advisor Family Office",
+  "payload": {
+   "dedup_key": "name:make schwab advisor family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Serving Family Offices | Schwab Advisor Services"
+   },
+   "identifiers": {},
+   "name": "Make Schwab Advisor Family Office",
+   "raw": {
+    "query": "\"multi family office\" advisor",
+    "title": "Serving Family Offices | Schwab Advisor Services"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://advisorservices.schwab.com/why-schwab/specialized-services/serving-family-offices"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:makes a successful family office|geo:?",
@@ -54928,6 +55687,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:minimum investment for a family office|geo:?",
+  "name": "Minimum Investment for a Family Office",
+  "payload": {
+   "dedup_key": "name:minimum investment for a family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "10 Family Office Investments Strategies For Long Term Wealth"
+   },
+   "identifiers": {},
+   "name": "Minimum Investment for a Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "10 Family Office Investments Strategies For Long Term Wealth"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://smartparentguides.com/family-office-investments-strategies"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:mission and strategy a family office|geo:?",
   "name": "Mission and strategy. A Family Office",
   "payload": {
@@ -55616,6 +56398,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:mousse partners family office|geo:?",
+  "name": "Mousse Partners Family Office",
+  "payload": {
+   "dedup_key": "name:mousse partners family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "identifiers": {},
+   "name": "Mousse Partners Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.fintrx.com/blog/top-viewed-family-office-profiles-on-fintrx-q1-2025-insights"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:mousse partners is family office|geo:?",
   "name": "Mousse Partners is the Family Office",
   "payload": {
@@ -55924,6 +56729,29 @@
    "source_url": "https://cfb.unisg.ch/fileadmin/user_upload/HSG_ROOT/Institut_CFB/Forschung/Hauptforschungsgebiete/Governance_in_Familienunternehmen/2021_CS_White_Paper_The_Way_Forward_for_Family_Offices_englisch.pdf"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:much money do you need for a single family office|geo:?",
+  "name": "much money do you need for a single Family Office",
+  "payload": {
+   "dedup_key": "name:much money do you need for a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What Is a Single Family Office? Definition, Setup & Costs | TFOA"
+   },
+   "identifiers": {},
+   "name": "much money do you need for a single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "What Is a Single Family Office? Definition, Setup & Costs | TFOA"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://tfoa.info/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:multi family office faqs fintrx is a unified family office|geo:?",
@@ -59578,6 +60406,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:patriarch partners is a family office|geo:?",
+  "name": "Patriarch Partners is a Family Office",
+  "payload": {
+   "dedup_key": "name:patriarch partners is a family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "USA Family Office List"
+   },
+   "identifiers": {},
+   "name": "Patriarch Partners is a Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "USA Family Office List"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://familyofficelist.com/lists/usa-family-office-list"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:patrimium today is a global multi family office|geo:?",
   "name": "Patrimium today is a global multi Family Office",
   "payload": {
@@ -59816,6 +60667,29 @@
    "source_url": "https://www.familyvc.com/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:pelican family office|geo:?",
+  "name": "Pelican Family Office",
+  "payload": {
+   "dedup_key": "name:pelican family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Homepage - Pelican Family Office"
+   },
+   "identifiers": {},
+   "name": "Pelican Family Office",
+   "raw": {
+    "query": "\"multi family office\" advisor",
+    "title": "Homepage - Pelican Family Office"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://pelicanfo.com"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:penrose is a single family office|geo:?",
@@ -60104,6 +60978,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:phipps family office|geo:?",
+  "name": "Phipps Family Office",
+  "payload": {
+   "dedup_key": "name:phipps family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "identifiers": {},
+   "name": "Phipps Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.fintrx.com/blog/top-viewed-family-office-profiles-on-fintrx-q1-2025-insights"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:phrases that build family office|geo:?",
   "name": "Phrases that build Family Office",
   "payload": {
@@ -60222,6 +61119,29 @@
    "source_url": "https://www.pitcairn.com/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:plain english guide to what a single family office|geo:?",
+  "name": "plain-English guide to what a single Family Office",
+  "payload": {
+   "dedup_key": "name:plain english guide to what a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What is a single family office? — HAWK Family Office"
+   },
+   "identifiers": {},
+   "name": "plain-English guide to what a single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "What is a single family office? — HAWK Family Office"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.hawkfo.com/insights-what-is-a-single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:plan wisely a family office|geo:?",
@@ -61553,6 +62473,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:pros and cons of a multi family office|geo:?",
+  "name": "Pros And Cons Of A Multi Family Office",
+  "payload": {
+   "dedup_key": "name:pros and cons of a multi family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What Is a Multi-Family Office?"
+   },
+   "identifiers": {},
+   "name": "Pros And Cons Of A Multi Family Office",
+   "raw": {
+    "query": "\"multi family office\" advisor",
+    "title": "What Is a Multi-Family Office?"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://cressetcapital.com/family-office/multi-family-office"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:pros and cons of receiving investment by a family office|geo:?",
   "name": "Pros and cons of receiving investment by a Family Office",
   "payload": {
@@ -62238,6 +63181,29 @@
    "source_url": "https://www.capboard.io/en/investors/family_office?page=1"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:rangel family office|geo:?",
+  "name": "Rangel Family Office",
+  "payload": {
+   "dedup_key": "name:rangel family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Top Family Office List"
+   },
+   "identifiers": {},
+   "name": "Rangel Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Top Family Office List"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://familyofficelist.com/lists/top-family-office-list"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:ranked by how many of fiduciary family office|geo:?",
@@ -64098,6 +65064,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:rockefeller capital management provides family office|geo:?",
+  "name": "Rockefeller Capital Management provides Family Office",
+  "payload": {
+   "dedup_key": "name:rockefeller capital management provides family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "USA Family Office List"
+   },
+   "identifiers": {},
+   "name": "Rockefeller Capital Management provides Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "USA Family Office List"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://familyofficelist.com/lists/usa-family-office-list"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:rockefeller family office|geo:?",
   "name": "Rockefeller Family Office",
   "payload": {
@@ -64573,6 +65562,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:sagard wealth provides wealth management and family office|geo:?",
+  "name": "Sagard Wealth provides wealth management and Family Office",
+  "payload": {
+   "dedup_key": "name:sagard wealth provides wealth management and family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "USA Family Office List"
+   },
+   "identifiers": {},
+   "name": "Sagard Wealth provides wealth management and Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "USA Family Office List"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://familyofficelist.com/lists/usa-family-office-list"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:saint leonard into a family office|geo:?",
   "name": "Saint Leonard into a Family Office",
   "payload": {
@@ -64715,6 +65727,29 @@
    "source_url": "https://www.openvc.app/investor-lists/family-offices"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:saputo family office|geo:?",
+  "name": "Saputo Family Office",
+  "payload": {
+   "dedup_key": "name:saputo family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Guide"
+   },
+   "identifiers": {},
+   "name": "Saputo Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Family Office Guide"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://family.dk/wp-content/uploads/2024/11/Bloomberg-FBN-Family-Office-guide-2024.pdf"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:sarah harris joined family office|geo:?",
@@ -66168,6 +67203,29 @@
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:sfo operates as a private single family office|geo:?",
+  "name": "SFO operates as a private single Family Office",
+  "payload": {
+   "dedup_key": "name:sfo operates as a private single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office: Definition, Structure & Benefits 2026 | Asora"
+   },
+   "identifiers": {},
+   "name": "SFO operates as a private single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office: Definition, Structure & Benefits 2026 | Asora"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://blog.asora.com/what-is-a-family-office"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:sfos like mousse partners and mars family office|geo:?",
@@ -68216,6 +69274,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:stanley and northern trust have expanded their family office|geo:?",
+  "name": "Stanley and Northern Trust have expanded their Family Office",
+  "payload": {
+   "dedup_key": "name:stanley and northern trust have expanded their family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Download the List: The Top 100 Family Offices and Their Strategic Investments | M Accelerator"
+   },
+   "identifiers": {},
+   "name": "Stanley and Northern Trust have expanded their Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "Download the List: The Top 100 Family Offices and Their Strategic Investments | M Accelerator"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://maccelerator.la/en/blog/investments/unveiling-the-power-players-the-top-100-family-offices-and-their-strategic-investments"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:stanley druckenmiller founder duquesne family office|geo:?",
   "name": "Stanley Druckenmiller Founder Duquesne Family Office",
   "payload": {
@@ -68930,6 +70011,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:structure and function a family office|geo:?",
+  "name": "Structure and Function A Family Office",
+  "payload": {
+   "dedup_key": "name:structure and function a family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Fund: Structure and Function"
+   },
+   "identifiers": {},
+   "name": "Structure and Function A Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "Family Office Fund: Structure and Function"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://workerscomplawattorney.com/what-is-a-family-office-fund-and-how-does-it-work"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:structure of a family office|geo:?",
   "name": "structure of a Family Office",
   "payload": {
@@ -69499,6 +70603,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:surprises many readers a family office|geo:?",
+  "name": "surprises many readers. A Family Office",
+  "payload": {
+   "dedup_key": "name:surprises many readers a family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Family Offices in 13F Data: Duquesne and Soros Explained"
+   },
+   "identifiers": {},
+   "name": "surprises many readers. A Family Office",
+   "raw": {
+    "query": "\"family office\" 13F filer",
+    "title": "Family Offices in 13F Data: Duquesne and Soros Explained"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://datasignalslab.com/blog/family-offices-in-13f-data-duquesne-and-soros-explained"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:swfi family office|geo:?",
   "name": "SWFI Family Office",
   "payload": {
@@ -69616,6 +70743,29 @@
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:table below shows family office|geo:?",
+  "name": "table below shows the Family Office",
+  "payload": {
+   "dedup_key": "name:table below shows family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Research LLC 13F Portfolio: Top Holdings & Latest Filing"
+   },
+   "identifiers": {},
+   "name": "table below shows the Family Office",
+   "raw": {
+    "query": "\"family office\" 13F filer",
+    "title": "Family Office Research LLC 13F Portfolio: Top Holdings & Latest Filing"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.holdingschannel.com/13f/family-office-research-llc-top-holdings"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:talpion is a new york based single family office|geo:?",
@@ -69953,6 +71103,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:tfoa a single family office|geo:?",
+  "name": "TFOA A single Family Office",
+  "payload": {
+   "dedup_key": "name:tfoa a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What Is a Single Family Office? Definition, Setup & Costs | TFOA"
+   },
+   "identifiers": {},
+   "name": "TFOA A single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "What Is a Single Family Office? Definition, Setup & Costs | TFOA"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://tfoa.info/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:tfoa family office|geo:?",
   "name": "TFOA Family Office",
   "payload": {
@@ -70286,6 +71459,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:these tensions remain central to family office|geo:?",
+  "name": "These tensions remain central to Family Office",
+  "payload": {
+   "dedup_key": "name:these tensions remain central to family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "A Brief History of Family Offices"
+   },
+   "identifiers": {},
+   "name": "These tensions remain central to Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "A Brief History of Family Offices"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://umbrex.com/resources/family-office-set-up-and-operations-playbook/a-brief-history-of-family-offices"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:they believe in you to go do your work as a family office|geo:?",
   "name": "They believe in you. to go do your work. As a Family Office",
   "payload": {
@@ -70427,6 +71623,29 @@
    "source_url": "https://dakotalivepodcast.buzzsprout.com/2069872/episodes/18544899-inside-a-single-family-office-how-cios-allocate-capital-select-managers-and-think-long-term"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:think of a single family office|geo:?",
+  "name": "Think of a single Family Office",
+  "payload": {
+   "dedup_key": "name:think of a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office: Meaning, Purpose, Structure, Investment Options & More"
+   },
+   "identifiers": {},
+   "name": "Think of a single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office: Meaning, Purpose, Structure, Investment Options & More"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.equirus.com/wealth/glossary/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:third generation portuguese origin single family office|geo:?",
@@ -71186,6 +72405,52 @@
    "source_url": "https://www.ey.com/en_gl/services/family-enterprise/family-office"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:to see which stocks family office|geo:?",
+  "name": "To see which stocks Family Office",
+  "payload": {
+   "dedup_key": "name:to see which stocks family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Research 13F Filing for Q3 2025 | 13Radar"
+   },
+   "identifiers": {},
+   "name": "To see which stocks Family Office",
+   "raw": {
+    "query": "\"family office\" 13F filer",
+    "title": "Family Office Research 13F Filing for Q3 2025 | 13Radar"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.13radar.com/filer/family-office-research/filings/q3-2025"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:to see which stocks fiduciary family office|geo:?",
+  "name": "To see which stocks Fiduciary Family Office",
+  "payload": {
+   "dedup_key": "name:to see which stocks fiduciary family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Fiduciary Family Office 13F Filing for Q4 2025 | 13Radar"
+   },
+   "identifiers": {},
+   "name": "To see which stocks Fiduciary Family Office",
+   "raw": {
+    "query": "\"family office\" 13F filer",
+    "title": "Fiduciary Family Office 13F Filing for Q4 2025 | 13Radar"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.13radar.com/filer/fiduciary-family-office/filings/q4-2025"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:to set up a family office|geo:?",
@@ -72783,6 +74048,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:unlike a multi family office|geo:?",
+  "name": "Unlike a multi Family Office",
+  "payload": {
+   "dedup_key": "name:unlike a multi family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office: Meaning, Purpose, Structure, Investment Options & More"
+   },
+   "identifiers": {},
+   "name": "Unlike a multi Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office: Meaning, Purpose, Structure, Investment Options & More"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.equirus.com/wealth/glossary/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:unstable pattern of family office|geo:?",
   "name": "unstable pattern of Family Office",
   "payload": {
@@ -73091,6 +74379,29 @@
    "source_url": "https://www.familywealthreport.com/article.php/US-Wealth-Manager-Launches-Family-Office-Offering-"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:usa family office|geo:?",
+  "name": "USA Family Office",
+  "payload": {
+   "dedup_key": "name:usa family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "USA Family Office List"
+   },
+   "identifiers": {},
+   "name": "USA Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "USA Family Office List"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://familyofficelist.com/lists/usa-family-office-list"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:useful family office|geo:?",
@@ -73495,6 +74806,52 @@
    "source_url": "https://familyofficehub.io/blog/new-leichtman-levine-family-office-launched-ll3-ventures/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:vesta family office|geo:?",
+  "name": "Vesta Family Office",
+  "payload": {
+   "dedup_key": "name:vesta family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Guide"
+   },
+   "identifiers": {},
+   "name": "Vesta Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Family Office Guide"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://family.dk/wp-content/uploads/2024/11/Bloomberg-FBN-Family-Office-guide-2024.pdf"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:viewed family office|geo:?",
+  "name": "Viewed Family Office",
+  "payload": {
+   "dedup_key": "name:viewed family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "identifiers": {},
+   "name": "Viewed Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.fintrx.com/blog/top-viewed-family-office-profiles-on-fintrx-q1-2025-insights"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:vincenzo is a director in kaufman rossin s family office|geo:?",
@@ -74807,6 +76164,29 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:we serve your family office|geo:?",
+  "name": "we serve your Family Office",
+  "payload": {
+   "dedup_key": "name:we serve your family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Serving Family Offices | Schwab Advisor Services"
+   },
+   "identifiers": {},
+   "name": "we serve your Family Office",
+   "raw": {
+    "query": "\"multi family office\" advisor",
+    "title": "Serving Family Offices | Schwab Advisor Services"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://advisorservices.schwab.com/why-schwab/specialized-services/serving-family-offices"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:we sincerely thank family office|geo:?",
   "name": "We sincerely thank the Family Office",
   "payload": {
@@ -75187,6 +76567,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:wealth management strategy a single family office|geo:?",
+  "name": "Wealth Management Strategy A single Family Office",
+  "payload": {
+   "dedup_key": "name:wealth management strategy a single family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office: Structure, Functions and Wealth Management Strategy"
+   },
+   "identifiers": {},
+   "name": "Wealth Management Strategy A single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office: Structure, Functions and Wealth Management Strategy"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://antaras-group.ch/https-antaras-group-ch-blog-single-family-office-2"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:wealth management vs family office|geo:?",
   "name": "Wealth Management vs Family Office",
   "payload": {
@@ -75492,6 +76895,29 @@
    "source_url": "https://www.bettonfamily.com/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:wertheimer family office|geo:?",
+  "name": "Wertheimer Family Office",
+  "payload": {
+   "dedup_key": "name:wertheimer family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "identifiers": {},
+   "name": "Wertheimer Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Top Viewed Family Office Profiles on FINTRX – Q1 2025 Insights"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.fintrx.com/blog/top-viewed-family-office-profiles-on-fintrx-q1-2025-insights"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:wertheimer reportedly opens a geneva family office|geo:?",
@@ -76344,6 +77770,29 @@
    "source_url": "https://advisors.ubs.com/mediahandler/media/704987/Building%20a%20Family%20Office%20to%20Steward%20Family%20Wealth%20and%20Values.pdf"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:while not a traditional family office|geo:?",
+  "name": "While not a traditional Family Office",
+  "payload": {
+   "dedup_key": "name:while not a traditional family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Family Office - Pandaconnect"
+   },
+   "identifiers": {},
+   "name": "While not a traditional Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "Family Office - Pandaconnect"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://pandaconnect.com/family-office-history"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:while one client may need a family office|geo:?",
@@ -77658,6 +79107,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:xp multi family office|geo:?",
+  "name": "XP Multi Family Office",
+  "payload": {
+   "dedup_key": "name:xp multi family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Top Family Office List"
+   },
+   "identifiers": {},
+   "name": "XP Multi Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Top Family Office List"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://familyofficelist.com/lists/top-family-office-list"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:xylogenesis is an independent family office|geo:?",
   "name": "Xylogenesis is an independent Family Office",
   "payload": {
@@ -77680,6 +79152,29 @@
    "source_url": "https://www.linkedin.com/in/richardjwolkowitz"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:yedabase summit trail advisors is a multi family office|geo:?",
+  "name": "YedaBase Summit Trail Advisors is a multi Family Office",
+  "payload": {
+   "dedup_key": "name:yedabase summit trail advisors is a multi family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "10 family offices that file 13F reports (2026) | YedaBase"
+   },
+   "identifiers": {},
+   "name": "YedaBase Summit Trail Advisors is a multi Family Office",
+   "raw": {
+    "query": "\"family office\" 13F filer",
+    "title": "10 family offices that file 13F reports (2026) | YedaBase"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://yedabase.com/blog/family-offices-that-file-13f"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:yes a family office|geo:?",
@@ -77846,6 +79341,29 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:york is widely regarded as first family office|geo:?",
+  "name": "York is widely regarded as the first Family Office",
+  "payload": {
+   "dedup_key": "name:york is widely regarded as first family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What is a Family Office? Purpose, Value and Structures | Martin Roll"
+   },
+   "identifiers": {},
+   "name": "York is widely regarded as the first Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "What is a Family Office? Purpose, Value and Structures | Martin Roll"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://martinroll.com/resources/articles/family-office/what-is-the-purpose-and-value-of-a-family-office-a-global-overview"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:york multi family office|geo:?",
   "name": "York Multi Family Office",
   "payload": {
@@ -77958,6 +79476,29 @@
    },
    "source_class": "Web search (Tavily)",
    "source_url": "https://creativeplanning.com/insights/family-office/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:you can learn more about how our dedicated family office|geo:?",
+  "name": "You can learn more about how our dedicated Family Office",
+  "payload": {
+   "dedup_key": "name:you can learn more about how our dedicated family office|geo:?",
+   "discovered_at": "2026-12-01",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What Is a Multi-Family Office and Do I Need One? A Complete Guide"
+   },
+   "identifiers": {},
+   "name": "You can learn more about how our dedicated Family Office",
+   "raw": {
+    "query": "\"multi family office\" advisor",
+    "title": "What Is a Multi-Family Office and Do I Need One? A Complete Guide"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.commonsllc.com/insights/what-is-a-multi-family-office-and-do-i-need-one"
   },
   "source_class": "Web search (Tavily)"
  },
