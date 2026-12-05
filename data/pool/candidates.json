@@ -23634,6 +23634,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:alphacore s acquisition of streamline family office|geo:?",
+  "name": "AlphaCore's acquisition of Streamline Family Office",
+  "payload": {
+   "dedup_key": "name:alphacore s acquisition of streamline family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Americana Partners launches family office group with $12.1B in assets — InvestLin"
+   },
+   "identifiers": {},
+   "name": "AlphaCore's acquisition of Streamline Family Office",
+   "raw": {
+    "published": "2026-09-23T15:29:06.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Americana Partners launches family office group with $12.1B in assets — InvestLin"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://investlin.com/americana-partners-launches-family-office-group-with-121b-in-assets"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:alphacore wealth advisory has launched a new family office|geo:?",
   "name": "AlphaCore Wealth Advisory has launched a new Family Office",
   "payload": {
@@ -30535,6 +30559,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:campden wealth family office|geo:?",
+  "name": "Campden Wealth. The Family Office",
+  "payload": {
+   "dedup_key": "name:campden wealth family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Should I Start a Single-Family Office? Why the Math Usually Doesn't Work"
+   },
+   "identifiers": {},
+   "name": "Campden Wealth. The Family Office",
+   "raw": {
+    "published": "2026-09-24T19:47:21.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Should I Start a Single-Family Office? Why the Math Usually Doesn't Work"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.scsfinancial.com/should-i-start-a-single-family-office-why-the-math-usually-doesnt-work/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:campden wealth global family office|geo:?",
   "name": "Campden Wealth Global Family Office",
   "payload": {
@@ -34678,6 +34726,54 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:corecam family office|geo:?",
+  "name": "Corecam Family Office",
+  "payload": {
+   "dedup_key": "name:corecam family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Corecam | a Global family office specialising in portfolio management and private market solutions"
+   },
+   "identifiers": {},
+   "name": "Corecam Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Corecam | a Global family office specialising in portfolio management and private market solutions"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://corecam.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:corecam is a family office|geo:?",
+  "name": "Corecam is a Family Office",
+  "payload": {
+   "dedup_key": "name:corecam is a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Corecam | a Global family office specialising in portfolio management and private market solutions"
+   },
+   "identifiers": {},
+   "name": "Corecam is a Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Corecam | a Global family office specialising in portfolio management and private market solutions"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://corecam.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:corinthian partners family office|geo:?",
   "name": "Corinthian Partners Family Office",
   "payload": {
@@ -36743,6 +36839,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:depending on size of family office|geo:?",
+  "name": "Depending on the size of the Family Office",
+  "payload": {
+   "dedup_key": "name:depending on size of family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Do You Know the Type? Family Office vs Investment Company"
+   },
+   "identifiers": {},
+   "name": "Depending on the size of the Family Office",
+   "raw": {
+    "published": "2024-10-14T07:12:36.000Z",
+    "query": "\"family office\" investment firm",
+    "title": "Do You Know the Type? Family Office vs Investment Company"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://harbourfg.com/en/do-you-know-the-type-family-office-vs-investment-company/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -40370,6 +40490,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://clearingcustody.fidelity.com/insights/topics/running-your-business/expert-advice-for-starting-a-family-office"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:effective family office|geo:?",
+  "name": "effective Family Office",
+  "payload": {
+   "dedup_key": "name:effective family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Americana Partners launches family office group with $12.1B in assets — InvestLin"
+   },
+   "identifiers": {},
+   "name": "effective Family Office",
+   "raw": {
+    "published": "2026-09-23T15:29:06.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Americana Partners launches family office group with $12.1B in assets — InvestLin"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://investlin.com/americana-partners-launches-family-office-group-with-121b-in-assets"
   },
   "source_class": "Web search (EXA)"
  },
@@ -51049,6 +51193,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:he also worked for a swiss global family office|geo:?",
+  "name": "He also worked for a Swiss global Family Office",
+  "payload": {
+   "dedup_key": "name:he also worked for a swiss global family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Phillip Hackleman, Alexandra Valentin, and Juan Carlos Freile Found a New Multi-Family Office in Miami - Funds Society"
+   },
+   "identifiers": {},
+   "name": "He also worked for a Swiss global Family Office",
+   "raw": {
+    "published": "2024-06-10T15:03:33.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Phillip Hackleman, Alexandra Valentin, and Juan Carlos Freile Found a New Multi-Family Office in Miami - Funds Society"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.fundssociety.com/en/news/business/philip-hackleman-alexandra-valentin-and-juan-carlos-freile-found-a-new-multi-family-office-in-miami/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:he has advised on and implemented family office|geo:?",
   "name": "He has advised on and implemented Family Office",
   "payload": {
@@ -53441,6 +53609,30 @@
    "source_url": "https://www.squirepattonboggs.com/media/mbfbmlbe/family-office-insights-section-13-f-compliance.pdf"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:if a single family office|geo:?",
+  "name": "If a single Family Office",
+  "payload": {
+   "dedup_key": "name:if a single family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Should I Start a Single-Family Office? Why the Math Usually Doesn't Work"
+   },
+   "identifiers": {},
+   "name": "If a single Family Office",
+   "raw": {
+    "published": "2026-09-24T19:47:21.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Should I Start a Single-Family Office? Why the Math Usually Doesn't Work"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.scsfinancial.com/should-i-start-a-single-family-office-why-the-math-usually-doesnt-work/"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:if conclusion is that family office|geo:?",
@@ -56662,6 +56854,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:it is a core competence of family office|geo:?",
+  "name": "It is a core competence of the Family Office",
+  "payload": {
+   "dedup_key": "name:it is a core competence of family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Do You Know the Type? Family Office vs Investment Company"
+   },
+   "identifiers": {},
+   "name": "It is a core competence of the Family Office",
+   "raw": {
+    "published": "2024-10-14T07:12:36.000Z",
+    "query": "\"family office\" investment firm",
+    "title": "Do You Know the Type? Family Office vs Investment Company"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://harbourfg.com/en/do-you-know-the-type-family-office-vs-investment-company/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:it is a single family office|geo:?",
   "name": "It is a single Family Office",
   "payload": {
@@ -58705,6 +58921,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:knight represents a new generation of family office|geo:?",
+  "name": "Knight represents a new generation of the Family Office",
+  "payload": {
+   "dedup_key": "name:knight represents a new generation of family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Legacy Knight - Multi-Family Office Based in Dallas"
+   },
+   "identifiers": {},
+   "name": "Knight represents a new generation of the Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Legacy Knight - Multi-Family Office Based in Dallas"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://legacyknight.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:knowing when your a family office|geo:?",
   "name": "Knowing When Your ... A Family Office",
   "payload": {
@@ -60008,6 +60248,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://couryfirm.com/multi-family-office/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:legacy knight is an independent family office|geo:?",
+  "name": "Legacy Knight is an independent Family Office",
+  "payload": {
+   "dedup_key": "name:legacy knight is an independent family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Legacy Knight - Multi-Family Office Based in Dallas"
+   },
+   "identifiers": {},
+   "name": "Legacy Knight is an independent Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Legacy Knight - Multi-Family Office Based in Dallas"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://legacyknight.com/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -63724,6 +63988,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:mfo vs single family office|geo:?",
+  "name": "MFO vs single Family Office",
+  "payload": {
+   "dedup_key": "name:mfo vs single family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "The Definitive Guide to MultiFamily Offices | MultiFamilyOffices.com"
+   },
+   "identifiers": {},
+   "name": "MFO vs single Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "The Definitive Guide to MultiFamily Offices | MultiFamilyOffices.com"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://multifamilyoffices.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:mga ventures family office|geo:?",
   "name": "MGA Ventures Family Office",
   "payload": {
@@ -65789,6 +66077,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.netacn.com/blog/do-family-offices-have-to-file-form13f"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:need to report short sale transactions on family office|geo:?",
+  "name": "Need to Report Short-sale Transactions on Family Office",
+  "payload": {
+   "dedup_key": "name:need to report short sale transactions on family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Certain Family Offices May Need to Report Short-sale Transactions on ..."
+   },
+   "identifiers": {},
+   "name": "Need to Report Short-sale Transactions on Family Office",
+   "raw": {
+    "published": "2025-01-17T00:00:00.000Z",
+    "query": "\"family office\" SEC 13F filings",
+    "title": "Certain Family Offices May Need to Report Short-sale Transactions on ..."
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.lexology.com/library/detail.aspx?g=8b3f7b26-eea4-4fa7-b0ae-435528a3be18"
   },
   "source_class": "Web search (EXA)"
  },
@@ -69393,6 +69705,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.kxinvestor.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:partners has announced its formal launch as a family office|geo:?",
+  "name": "Partners has announced its formal launch as a Family Office",
+  "payload": {
+   "dedup_key": "name:partners has announced its formal launch as a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "New Family Office Firm Takes Flight"
+   },
+   "identifiers": {},
+   "name": "Partners has announced its formal launch as a Family Office",
+   "raw": {
+    "published": "2026-10-09T00:00:00.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "New Family Office Firm Takes Flight"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.familywealthreport.com/article.php/New-Family-Office-Firm-Takes-Flight-"
   },
   "source_class": "Web search (EXA)"
  },
@@ -74484,6 +74820,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:rias that are formalizing family office|geo:?",
+  "name": "RIAs that are formalizing Family Office",
+  "payload": {
+   "dedup_key": "name:rias that are formalizing family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Americana Partners launches family office group with $12.1B in assets — InvestLin"
+   },
+   "identifiers": {},
+   "name": "RIAs that are formalizing Family Office",
+   "raw": {
+    "published": "2026-09-23T15:29:06.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Americana Partners launches family office group with $12.1B in assets — InvestLin"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://investlin.com/americana-partners-launches-family-office-group-with-121b-in-assets"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:rias to either open dedicated family office|geo:?",
   "name": "RIAs to either open dedicated Family Office",
   "payload": {
@@ -74504,6 +74864,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.wealthmanagement.com/ria-news/-2-7b-angeles-wealth-makes-first-acquisition-to-seed-family-office-division"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:richard c wilson has run family office|geo:?",
+  "name": "Richard C. Wilson has run Family Office",
+  "payload": {
+   "dedup_key": "name:richard c wilson has run family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "The Definitive Guide to MultiFamily Offices | MultiFamilyOffices.com"
+   },
+   "identifiers": {},
+   "name": "Richard C. Wilson has run Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "The Definitive Guide to MultiFamily Offices | MultiFamilyOffices.com"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://multifamilyoffices.com/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -80196,6 +80580,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:start a family office|geo:?",
+  "name": "Start a Family Office",
+  "payload": {
+   "dedup_key": "name:start a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "The Definitive Guide to MultiFamily Offices | MultiFamilyOffices.com"
+   },
+   "identifiers": {},
+   "name": "Start a Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "The Definitive Guide to MultiFamily Offices | MultiFamilyOffices.com"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://multifamilyoffices.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:start with family office|geo:?",
   "name": "Start with the Family Office",
   "payload": {
@@ -82900,6 +83308,30 @@
    "source_url": "https://www.equirus.com/wealth/glossary/single-family-office"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:thinking of creating a family office|geo:?",
+  "name": "Thinking of Creating a Family Office",
+  "payload": {
+   "dedup_key": "name:thinking of creating a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Should I Start a Single-Family Office? Why the Math Usually Doesn't Work"
+   },
+   "identifiers": {},
+   "name": "Thinking of Creating a Family Office",
+   "raw": {
+    "published": "2026-09-24T19:47:21.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Should I Start a Single-Family Office? Why the Math Usually Doesn't Work"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.scsfinancial.com/should-i-start-a-single-family-office-why-the-math-usually-doesnt-work/"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:third generation portuguese origin single family office|geo:?",
@@ -87682,6 +88114,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:we help families determine whether a family office|geo:?",
+  "name": "We help families determine whether a Family Office",
+  "payload": {
+   "dedup_key": "name:we help families determine whether a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Corecam | a Global family office specialising in portfolio management and private market solutions"
+   },
+   "identifiers": {},
+   "name": "We help families determine whether a Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Corecam | a Global family office specialising in portfolio management and private market solutions"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://corecam.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:we look for ways to make family office|geo:?",
   "name": "We look for ways to make the Family Office",
   "payload": {
@@ -91668,6 +92124,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:york city based single family office|geo:?",
+  "name": "York city-based single Family Office",
+  "payload": {
+   "dedup_key": "name:york city based single family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "upsher management company"
+   },
+   "identifiers": {},
+   "name": "York city-based single Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "upsher management company"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://linkedin.com/company/upsher-fo"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:york city family office|geo:?",
   "name": "York City Family Office",
   "payload": {
@@ -91943,6 +92423,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://aleta.io/knowledge-hub/multi-family-offices-a-complete-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:you can read more about family office|geo:?",
+  "name": "You can read more about Family Office",
+  "payload": {
+   "dedup_key": "name:you can read more about family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Do You Know the Type? Family Office vs Investment Company"
+   },
+   "identifiers": {},
+   "name": "You can read more about Family Office",
+   "raw": {
+    "published": "2024-10-14T07:12:36.000Z",
+    "query": "\"family office\" investment firm",
+    "title": "Do You Know the Type? Family Office vs Investment Company"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://harbourfg.com/en/do-you-know-the-type-family-office-vs-investment-company/"
   },
   "source_class": "Web search (EXA)"
  },
