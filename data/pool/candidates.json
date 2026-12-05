@@ -25844,6 +25844,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:at echo family office|geo:?",
+  "name": "At Echo Family Office",
+  "payload": {
+   "dedup_key": "name:at echo family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Investment Firm | Capital Allocation and Fundraising | Echo Family Office"
+   },
+   "identifiers": {},
+   "name": "At Echo Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "Family Office Investment Firm | Capital Allocation and Fundraising | Echo Family Office"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.echofamilyoffice.com"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:at fractional family office|geo:?",
   "name": "At Fractional Family Office",
   "payload": {
@@ -26201,6 +26224,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:august oetker kg holding and de facto family office|geo:?",
+  "name": "August Oetker KG Holding company and de facto Family Office",
+  "payload": {
+   "dedup_key": "name:august oetker kg holding and de facto family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "August Oetker KG Holding company and de facto Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:aum hansi hansmann s new family office|geo:?",
   "name": "AUM Hansi Hansmann's New Family Office",
   "payload": {
@@ -26407,6 +26454,30 @@
    "name": "Australia. Detail and sources for Buxton Family Office",
    "raw": {
     "published": "2026-03-29T13:54:49.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:australia detail and sources for dodge family office|geo:?",
+  "name": "Australia. Detail and sources for The Dodge Family Office",
+  "payload": {
+   "dedup_key": "name:australia detail and sources for dodge family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Australia. Detail and sources for The Dodge Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
     "query": "\"single family office\" investor",
     "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
    },
@@ -27626,6 +27697,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:benefits of a family office|geo:?",
+  "name": "benefits of a Family Office",
+  "payload": {
+   "dedup_key": "name:benefits of a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "What Is a Family Office and Do I Need One?"
+   },
+   "identifiers": {},
+   "name": "benefits of a Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "What Is a Family Office and Do I Need One?"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.citizensbank.com/private-banking/insights/what-is-a-family-office.aspx"
   },
   "source_class": "Web search (EXA)"
  },
@@ -29152,6 +29247,30 @@
   "source_class": "Web search (Serper)"
  },
  {
+  "dedup_key": "name:build referral loops every family office|geo:?",
+  "name": "Build referral loops. Every Family Office",
+  "payload": {
+   "dedup_key": "name:build referral loops every family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Offices and Private Equity: What Fund Managers Need to Know"
+   },
+   "identifiers": {},
+   "name": "Build referral loops. Every Family Office",
+   "raw": {
+    "published": "2025-12-25T20:08:40.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Family Offices and Private Equity: What Fund Managers Need to Know"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://pipelineroad.com/blog/family-offices-private-equity"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:build universe from family office|geo:?",
   "name": "Build the universe from the Family Office",
   "payload": {
@@ -29461,6 +29580,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:burnham group burnham group is a private family office|geo:?",
+  "name": "Burnham Group Burnham Group is a private Family Office",
+  "payload": {
+   "dedup_key": "name:burnham group burnham group is a private family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Burnham Group Burnham Group is a private Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:business angels and family office|geo:?",
   "name": "Business Angels and Family Office",
   "payload": {
@@ -29720,6 +29863,29 @@
    "source_url": "https://www.wealthspire.com/news/wealthspire-launches-an-enhanced-family-office-for-complex-multi-generational-families/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:by creating rockefeller family office|geo:?",
+  "name": "By creating the Rockefeller Family Office",
+  "payload": {
+   "dedup_key": "name:by creating rockefeller family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "History of Family Offices - Family Office Advisory"
+   },
+   "identifiers": {},
+   "name": "By creating the Rockefeller Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "History of Family Offices - Family Office Advisory"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://family-office-advisory.com/docs/history-of-family-offices"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:by family office|geo:?",
@@ -30536,6 +30702,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:capital and mergers vancouver based canadian family office|geo:?",
+  "name": "Capital and Mergers Vancouver-based Canadian Family Office",
+  "payload": {
+   "dedup_key": "name:capital and mergers vancouver based canadian family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Capital and Mergers Vancouver-based Canadian Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:capital brief andrew hagger launches family office|geo:?",
   "name": "Capital Brief Andrew Hagger launches Family Office",
   "payload": {
@@ -30675,6 +30865,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.wealthmanagement.com/ria-news/-2-7b-angeles-wealth-makes-first-acquisition-to-seed-family-office-division"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:capital group nashville capital group is a family office|geo:?",
+  "name": "Capital Group Nashville Capital Group is a Family Office",
+  "payload": {
+   "dedup_key": "name:capital group nashville capital group is a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Capital Group Nashville Capital Group is a Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
   },
   "source_class": "Web search (EXA)"
  },
@@ -30843,6 +31057,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://markets.financialcontent.com/stocks/article/bizwire-2026-10-8-sagepoint-capital-partners-launches-with-2b-in-client-assets-betting-on-trust-and-stewardship"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:capital partners kliro capital partners is a family office|geo:?",
+  "name": "Capital Partners Kliro Capital Partners is a Family Office",
+  "payload": {
+   "dedup_key": "name:capital partners kliro capital partners is a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Capital Partners Kliro Capital Partners is a Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
   },
   "source_class": "Web search (EXA)"
  },
@@ -36579,6 +36817,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:detail and sources for far east capital family office|geo:?",
+  "name": "Detail and sources for Far East Capital The Family Office",
+  "payload": {
+   "dedup_key": "name:detail and sources for far east capital family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Detail and sources for Far East Capital The Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:detail and sources for fayer family office|geo:?",
   "name": "Detail and sources for Fayer Family Office",
   "payload": {
@@ -37491,6 +37753,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:detail and sources for zoma capital private family office|geo:?",
+  "name": "Detail and sources for Zoma Capital Private Family Office",
+  "payload": {
+   "dedup_key": "name:detail and sources for zoma capital private family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Detail and sources for Zoma Capital Private Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:determining if a family office|geo:?",
   "name": "Determining if a Family Office",
   "payload": {
@@ -37825,6 +38111,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:difference between family office|geo:?",
+  "name": "difference between Family Office",
+  "payload": {
+   "dedup_key": "name:difference between family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What is the difference between Family Office Investment Firm vs Wealth Manager"
+   },
+   "identifiers": {},
+   "name": "difference between Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "What is the difference between Family Office Investment Firm vs Wealth Manager"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.ziprecruiter.com/e/family-office-investment-firm-what-is-the-difference-between-family-office-investment-firm-vs-wealth-manager"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:direct deal revolution family office|geo:?",
   "name": "Direct Deal Revolution Family Office",
   "payload": {
@@ -37845,6 +38154,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://venturemage.com/family-office-investors"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:direct investing allows family office|geo:?",
+  "name": "Direct investing allows Family Office",
+  "payload": {
+   "dedup_key": "name:direct investing allows family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Direct Investing by Family Offices: A Legal Primer"
+   },
+   "identifiers": {},
+   "name": "Direct investing allows Family Office",
+   "raw": {
+    "published": "2025-10-02T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Direct Investing by Family Offices: A Legal Primer"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.sadis.com/insights/family-offices-direct-investing"
   },
   "source_class": "Web search (EXA)"
  },
@@ -50518,6 +50851,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:history of family offices family office|geo:?",
+  "name": "History of Family Offices - Family Office",
+  "payload": {
+   "dedup_key": "name:history of family offices family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "History of Family Offices - Family Office Advisory"
+   },
+   "identifiers": {},
+   "name": "History of Family Offices - Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "History of Family Offices - Family Office Advisory"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://family-office-advisory.com/docs/history-of-family-offices"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:history of family office|geo:?",
   "name": "History of the Family Office",
   "payload": {
@@ -50703,6 +51059,30 @@
    "source_url": "https://whalewisdom.com/filer/independent-family-office-llc"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:holdings lynch holdings is a dallas based family office|geo:?",
+  "name": "Holdings Lynch Holdings is a Dallas-based Family Office",
+  "payload": {
+   "dedup_key": "name:holdings lynch holdings is a dallas based family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Holdings Lynch Holdings is a Dallas-based Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:holdings malkin holdings is a new york based family office|geo:?",
@@ -54726,6 +55106,29 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:investment firm vs wealth manager family office|geo:?",
+  "name": "Investment Firm vs Wealth Manager Family Office",
+  "payload": {
+   "dedup_key": "name:investment firm vs wealth manager family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What is the difference between Family Office Investment Firm vs Wealth Manager"
+   },
+   "identifiers": {},
+   "name": "Investment Firm vs Wealth Manager Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "What is the difference between Family Office Investment Firm vs Wealth Manager"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.ziprecruiter.com/e/family-office-investment-firm-what-is-the-difference-between-family-office-investment-firm-vs-wealth-manager"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:investment fund managed by hamburg based family office|geo:?",
   "name": "investment fund managed by Hamburg-based Family Office",
   "payload": {
@@ -55322,6 +55725,29 @@
    "source_url": "https://www.familywealthreport.com/article.php/-Former-JP-Morgan-Advisors-Leaders-Launch-%2418.6-Billion-RIA"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:it best to operate as a single or multi family office|geo:?",
+  "name": "it best to operate as a single or multi Family Office",
+  "payload": {
+   "dedup_key": "name:it best to operate as a single or multi family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Understanding Single Family Offices: A Comprehensive Guide | Asseta"
+   },
+   "identifiers": {},
+   "name": "it best to operate as a single or multi Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Understanding Single Family Offices: A Comprehensive Guide | Asseta"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.asseta.ai/resources/understanding-single-family-offices-a-comprehensive-guide"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:it has since grown into a full service family office|geo:?",
@@ -66913,6 +67339,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:orion bridge capit family office|geo:?",
+  "name": "Orion Bridge Capit Family Office",
+  "payload": {
+   "dedup_key": "name:orion bridge capit family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "List of the Best Family Offices - Investor Directory [2026]"
+   },
+   "identifiers": {},
+   "name": "Orion Bridge Capit Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "List of the Best Family Offices - Investor Directory [2026]"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.openvc.app/investor-lists/family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:osint verified profile of insight family office|geo:?",
   "name": "OSINT-verified profile of Insight Family Office",
   "payload": {
@@ -67099,6 +67549,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:oversight a family office|geo:?",
+  "name": "oversight a Family Office",
+  "payload": {
+   "dedup_key": "name:oversight a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "What Is a Family Office and Do I Need One?"
+   },
+   "identifiers": {},
+   "name": "oversight a Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "What Is a Family Office and Do I Need One?"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.citizensbank.com/private-banking/insights/what-is-a-family-office.aspx"
   },
   "source_class": "Web search (EXA)"
  },
@@ -67386,6 +67860,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.parabelluminvestments.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:pardon pardon is a modern family office|geo:?",
+  "name": "Pardon Pardon is a modern Family Office",
+  "payload": {
+   "dedup_key": "name:pardon pardon is a modern family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Pardon Pardon is a modern Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
   },
   "source_class": "Web search (EXA)"
  },
@@ -67911,6 +68409,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.qfamilyoffice.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:partners richmont capital partners is a family office|geo:?",
+  "name": "Partners Richmont Capital Partners is a Family Office",
+  "payload": {
+   "dedup_key": "name:partners richmont capital partners is a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Partners Richmont Capital Partners is a Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
   },
   "source_class": "Web search (EXA)"
  },
@@ -71502,6 +72024,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:real capital london real capital london is a family office|geo:?",
+  "name": "Real Capital London Real Capital London is a Family Office",
+  "payload": {
+   "dedup_key": "name:real capital london real capital london is a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Real Capital London Real Capital London is a Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:real estate focused family office|geo:?",
   "name": "Real estate-focused Family Office",
   "payload": {
@@ -73168,6 +73714,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:robbins gupta holdings exclusive family office|geo:?",
+  "name": "Robbins Gupta Holdings The exclusive Family Office",
+  "payload": {
+   "dedup_key": "name:robbins gupta holdings exclusive family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Robbins Gupta Holdings The exclusive Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:robertson stephens first true family office|geo:?",
   "name": "Robertson Stephens The first true Family Office",
   "payload": {
@@ -74162,6 +74732,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://schneider-fo.com/en/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:schoeller family office|geo:?",
+  "name": "SCHOELLER & Co Family Office",
+  "payload": {
+   "dedup_key": "name:schoeller family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Registry: who runs each office, with sources — Swiss, Liechtenstein, Austrian, German, Dubai and US family offices"
+   },
+   "identifiers": {},
+   "name": "SCHOELLER & Co Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Family Office Registry: who runs each office, with sources — Swiss, Liechtenstein, Austrian, German, Dubai and US family offices"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficeregistry.com/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -75498,6 +76092,29 @@
    "source_url": "https://somerspartnership.com/family-office-consultants/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:setting up a single family office|geo:?",
+  "name": "Setting Up a Single Family Office",
+  "payload": {
+   "dedup_key": "name:setting up a single family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Understanding Single Family Offices: A Comprehensive Guide | Asseta"
+   },
+   "identifiers": {},
+   "name": "Setting Up a Single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Understanding Single Family Offices: A Comprehensive Guide | Asseta"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.asseta.ai/resources/understanding-single-family-offices-a-comprehensive-guide"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:setting up family office|geo:?",
@@ -77017,6 +77634,30 @@
     "published": null,
     "query": "\"single family office\" investor",
     "title": "904 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:sloth capital sloth capital is a family office|geo:?",
+  "name": "Sloth Capital Sloth Capital is a Family Office",
+  "payload": {
+   "dedup_key": "name:sloth capital sloth capital is a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Sloth Capital Sloth Capital is a Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
@@ -84599,6 +85240,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:wa detail and sources for sdkb family office|geo:?",
+  "name": "WA. Detail and sources for SDKB Family Office",
+  "payload": {
+   "dedup_key": "name:wa detail and sources for sdkb family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "WA. Detail and sources for SDKB Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:walerud ventures family office|geo:?",
   "name": "Walerud Ventures Family Office",
   "payload": {
@@ -87776,6 +88441,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:who establishes a single family office|geo:?",
+  "name": "Who establishes a Single Family Office",
+  "payload": {
+   "dedup_key": "name:who establishes a single family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "What Is a Single Family Office (SFO)? | Oplu"
+   },
+   "identifiers": {},
+   "name": "Who establishes a Single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "What Is a Single Family Office (SFO)? | Oplu"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://oplu.com/resources/what-is-a-single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:who is efficient family office|geo:?",
   "name": "Who is the Efficient Family Office",
   "payload": {
@@ -88322,6 +89010,30 @@
    "source_url": "https://www.linkedin.com/pulse/how-you-know-single-family-office-when-find-one-tfoa"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:willcrest partners long term oriented family office|geo:?",
+  "name": "Willcrest Partners Long-term oriented Family Office",
+  "payload": {
+   "dedup_key": "name:willcrest partners long term oriented family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "identifiers": {},
+   "name": "Willcrest Partners Long-term oriented Family Office",
+   "raw": {
+    "published": "2026-03-29T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "902 Single Family Offices Worldwide (2026) | Praxis Rock"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:william c sinclair global head of family office|geo:?",
