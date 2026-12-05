@@ -22870,6 +22870,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:aga pudumjee family office|geo:?",
+  "name": "Aga & Pudumjee Family Office",
+  "payload": {
+   "dedup_key": "name:aga pudumjee family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Lazara Capital Advisors - Multi Family Office"
+   },
+   "identifiers": {},
+   "name": "Aga & Pudumjee Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Lazara Capital Advisors - Multi Family Office"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://lazara.in/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:agami family office|geo:?",
   "name": "Agami Family Office",
   "payload": {
@@ -23275,6 +23299,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:alexandre has responsibility for serving for family office|geo:?",
+  "name": "Alexandre has responsibility for serving for Family Office",
+  "payload": {
+   "dedup_key": "name:alexandre has responsibility for serving for family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family offices, private investment companies & enterprises"
+   },
+   "identifiers": {},
+   "name": "Alexandre has responsibility for serving for Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Family offices, private investment companies & enterprises"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.privatebank.citibank.com/we-serve/family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:alexandre monnier family office|geo:?",
   "name": "Alexandre Monnier Family Office",
   "payload": {
@@ -23419,6 +23467,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:all in family office|geo:?",
+  "name": "All in the Family Office",
+  "payload": {
+   "dedup_key": "name:all in family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "identifiers": {},
+   "name": "All in the Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://wgfa.wharton.upenn.edu/wp-content/uploads/2020/04/Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:all members of board of directors of family office|geo:?",
   "name": "All members of the board of directors of the Family Office",
   "payload": {
@@ -23488,6 +23560,54 @@
    "source_url": "https://www.allvuesystems.com/resources/what-is-a-family-office"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:alpha capital is a multi family office|geo:?",
+  "name": "Alpha Capital is a multi Family Office",
+  "payload": {
+   "dedup_key": "name:alpha capital is a multi family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Multi Family Office in Mumbai | Alpha Capital"
+   },
+   "identifiers": {},
+   "name": "Alpha Capital is a multi Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Multi Family Office in Mumbai | Alpha Capital"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.alphacapital.in/multi-family-office-in-mumbai/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:alpha capital multi family office|geo:?",
+  "name": "Alpha Capital Multi Family Office",
+  "payload": {
+   "dedup_key": "name:alpha capital multi family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Multi Family Office in Mumbai | Alpha Capital"
+   },
+   "identifiers": {},
+   "name": "Alpha Capital Multi Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Multi Family Office in Mumbai | Alpha Capital"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.alphacapital.in/multi-family-office-in-mumbai/"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:alphacore launches family office|geo:?",
@@ -26583,6 +26703,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:avanti capital is a multi generational family office|geo:?",
+  "name": "Avanti Capital is a multi-generational Family Office",
+  "payload": {
+   "dedup_key": "name:avanti capital is a multi generational family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Avanti Capital is a multi-generational Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:avanti mondo family office|geo:?",
   "name": "Avanti Mondo Family Office",
   "payload": {
@@ -27291,6 +27435,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://mundo.expert/en/BlogNews/The-Money-Machine-Multi-family-office-advisory"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:banks that offer family office|geo:?",
+  "name": "Banks that offer Family Office",
+  "payload": {
+   "dedup_key": "name:banks that offer family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "identifiers": {},
+   "name": "Banks that offer Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://wgfa.wharton.upenn.edu/wp-content/uploads/2020/04/Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
   },
   "source_class": "Web search (EXA)"
  },
@@ -28102,6 +28270,30 @@
    "source_url": "https://www.bessemertrust.com/family-office-services/san-diego"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:better private family office|geo:?",
+  "name": "Better Private Family Office",
+  "payload": {
+   "dedup_key": "name:better private family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Multi-Family Office | Granite Harbor Advisors"
+   },
+   "identifiers": {},
+   "name": "Better Private Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Multi-Family Office | Granite Harbor Advisors"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://graniteharbor.com/services/investment-advisory/multi-family-office"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:betton family office|geo:?",
@@ -29052,6 +29244,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://valueaddvc.com/family-office-tracker"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:boutique advisory practice focused on family office|geo:?",
+  "name": "boutique advisory practice focused on Family Office",
+  "payload": {
+   "dedup_key": "name:boutique advisory practice focused on family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "boutique advisory practice focused on Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -31299,6 +31515,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:cascade asset management is a single family office|geo:?",
+  "name": "Cascade Asset Management is a single Family Office",
+  "payload": {
+   "dedup_key": "name:cascade asset management is a single family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "2,000+ Direct-Investing Single Family Offices in the World"
+   },
+   "identifiers": {},
+   "name": "Cascade Asset Management is a single Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "2,000+ Direct-Investing Single Family Offices in the World"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://allfamilyoffices.com/databases/direct-investment-single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:case highlights family office|geo:?",
   "name": "Case highlights Family Office",
   "payload": {
@@ -31391,6 +31631,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://linkedin.com/company/cliffordcapital"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:cavender family office|geo:?",
+  "name": "Cavender Family Office",
+  "payload": {
+   "dedup_key": "name:cavender family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Cavender Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -31560,6 +31824,30 @@
    "source_url": "https://www.cbinsights.com/investor/the-family-office-of-bahrain"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:central role of a family office|geo:?",
+  "name": "central role of a Family Office",
+  "payload": {
+   "dedup_key": "name:central role of a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Regulation in Light of the Archegos Fallout"
+   },
+   "identifiers": {},
+   "name": "central role of a Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" SEC 13F filings",
+    "title": "Family Office Regulation in Light of the Archegos Fallout"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.congress.gov/crs_external_products/IF/PDF/IF11825/IF11825.3.pdf"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:centralized family office|geo:?",
@@ -32083,6 +32371,30 @@
    "source_url": "https://www.oxfordledge.com/13f/1756485-independent-family-office-llc"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:changing face of family office|geo:?",
+  "name": "Changing Face of the Family Office",
+  "payload": {
+   "dedup_key": "name:changing face of family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "identifiers": {},
+   "name": "Changing Face of the Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://wgfa.wharton.upenn.edu/wp-content/uploads/2020/04/Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:channel islands fund administration family office|geo:?",
@@ -32802,6 +33114,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:citi private bank s family office|geo:?",
+  "name": "Citi Private Bank's Family Office",
+  "payload": {
+   "dedup_key": "name:citi private bank s family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family offices, private investment companies & enterprises"
+   },
+   "identifiers": {},
+   "name": "Citi Private Bank's Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Family offices, private investment companies & enterprises"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.privatebank.citibank.com/we-serve/family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:citi wealth s global family office|geo:?",
   "name": "Citi Wealth's Global Family Office",
   "payload": {
@@ -32870,6 +33206,30 @@
    "source_url": "https://newcityfamilyoffice.com/about"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:claridge israel is a single family office|geo:?",
+  "name": "Claridge Israel is a single Family Office",
+  "payload": {
+   "dedup_key": "name:claridge israel is a single family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "2,000+ Direct-Investing Single Family Offices in the World"
+   },
+   "identifiers": {},
+   "name": "Claridge Israel is a single Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "2,000+ Direct-Investing Single Family Offices in the World"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://allfamilyoffices.com/databases/direct-investment-single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:classic family office|geo:?",
@@ -33128,6 +33488,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://linkedin.com/company/cliffordcapital"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:clifton voit le jour l agefi le family office|geo:?",
+  "name": "Clifton voit le jour - L'Agefi Le Family Office",
+  "payload": {
+   "dedup_key": "name:clifton voit le jour l agefi le family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Le family office Clifton voit le jour - L'Agefi"
+   },
+   "identifiers": {},
+   "name": "Clifton voit le jour - L'Agefi Le Family Office",
+   "raw": {
+    "published": "2026-09-03T13:34:32.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Le family office Clifton voit le jour - L'Agefi"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.agefi.fr/gestion-privee/actualites/le-family-office-clifton-voit-le-jour"
   },
   "source_class": "Web search (EXA)"
  },
@@ -35198,6 +35582,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:cynren family office|geo:?",
+  "name": "Cynren Family Office",
+  "payload": {
+   "dedup_key": "name:cynren family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Cynren Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:d rockefeller sr established rockefeller family office|geo:?",
   "name": "D. Rockefeller Sr. established the Rockefeller Family Office",
   "payload": {
@@ -35815,6 +36223,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:decision to base family office|geo:?",
+  "name": "decision to base the Family Office",
+  "payload": {
+   "dedup_key": "name:decision to base family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "identifiers": {},
+   "name": "decision to base the Family Office",
+   "raw": {
+    "published": "2026-10-30T03:32:04.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://eufinance.news/rolex-heirs-establish-geneva-family-office-to-manage-founders-legacy-through-diversified-investments/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:decision to form a family office|geo:?",
   "name": "decision to form a Family Office",
   "payload": {
@@ -36095,6 +36527,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://allfamilyoffices.com/databases/financial-services-single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:delhi ncr family office|geo:?",
+  "name": "Delhi NCR Family Office",
+  "payload": {
+   "dedup_key": "name:delhi ncr family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Delhi NCR Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -37942,6 +38398,30 @@
    "source_url": "https://en.wikipedia.org/wiki/DFO_Management"
   },
   "source_class": "Curated directory / reference (Wikipedia, associations)"
+ },
+ {
+  "dedup_key": "name:dfx family office|geo:?",
+  "name": "DFX Family Office",
+  "payload": {
+   "dedup_key": "name:dfx family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family office directory | Family Office Intelligence | DFX"
+   },
+   "identifiers": {},
+   "name": "DFX Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Family office directory | Family Office Intelligence | DFX"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://dfxintel.com/family-offices/offices"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:dhabi as first international outpost for his family office|geo:?",
@@ -39988,6 +40468,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:eighth annual global family office|geo:?",
+  "name": "eighth annual Global Family Office",
+  "payload": {
+   "dedup_key": "name:eighth annual global family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family offices, private investment companies & enterprises"
+   },
+   "identifiers": {},
+   "name": "eighth annual Global Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Family offices, private investment companies & enterprises"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.privatebank.citibank.com/we-serve/family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:eighty six credit suisse single family office|geo:?",
   "name": "Eighty-six Credit Suisse Single Family Office",
   "payload": {
@@ -41252,6 +41756,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:establishment of a formalised family office|geo:?",
+  "name": "establishment of a formalised Family Office",
+  "payload": {
+   "dedup_key": "name:establishment of a formalised family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "identifiers": {},
+   "name": "establishment of a formalised Family Office",
+   "raw": {
+    "published": "2026-10-30T03:32:04.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://eufinance.news/rolex-heirs-establish-geneva-family-office-to-manage-founders-legacy-through-diversified-investments/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:establishment of jadewell family office|geo:?",
   "name": "establishment of Jadewell Family Office",
   "payload": {
@@ -41391,6 +41919,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.openvc.app/investor-lists/family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:eu finance news rolex heirs establish geneva family office|geo:?",
+  "name": "EU Finance News Rolex Heirs Establish Geneva Family Office",
+  "payload": {
+   "dedup_key": "name:eu finance news rolex heirs establish geneva family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "identifiers": {},
+   "name": "EU Finance News Rolex Heirs Establish Geneva Family Office",
+   "raw": {
+    "published": "2026-10-30T03:32:04.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://eufinance.news/rolex-heirs-establish-geneva-family-office-to-manage-founders-legacy-through-diversified-investments/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -42626,6 +43178,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:eyra family office|geo:?",
+  "name": "Eyra Family Office",
+  "payload": {
+   "dedup_key": "name:eyra family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Eyra Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:faegre drinker biddle reath family office|geo:?",
   "name": "Faegre Drinker Biddle & Reath LLP Family Office",
   "payload": {
@@ -42955,6 +43531,30 @@
    "source_url": "https://dobetter.esade.edu/en/family-office-wealth"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:family dynamics influence structure of family office|geo:?",
+  "name": "Family Dynamics Influence the Structure of the Family Office",
+  "payload": {
+   "dedup_key": "name:family dynamics influence structure of family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "identifiers": {},
+   "name": "Family Dynamics Influence the Structure of the Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://wgfa.wharton.upenn.edu/wp-content/uploads/2020/04/Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:family enterprise family office|geo:?",
@@ -44041,6 +44641,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:fee only family office|geo:?",
+  "name": "Fee Only Family Office",
+  "payload": {
+   "dedup_key": "name:fee only family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "NYC Fintech Launches Multifamily Office For Centimillionaires, Billionaires"
+   },
+   "identifiers": {},
+   "name": "Fee Only Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "NYC Fintech Launches Multifamily Office For Centimillionaires, Billionaires"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.fa-mag.com/news/nyc-fintech-farther-launches-multi-family-office-for-centimillionaires--billionaires-86623.html"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:fee only new service is called farther family office|geo:?",
   "name": "fee-only new service is called Farther Family Office",
   "payload": {
@@ -44135,6 +44759,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:feinstein family office|geo:?",
+  "name": "Feinstein Family Office",
+  "payload": {
+   "dedup_key": "name:feinstein family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Darin Feinstein’s Family Office | The Feinstein Family Office"
+   },
+   "identifiers": {},
+   "name": "Feinstein Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Darin Feinstein’s Family Office | The Feinstein Family Office"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://feinsteinfamilyoffice.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:felman family office|geo:?",
   "name": "Felman Family Office",
   "payload": {
@@ -44178,6 +44826,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.fernadvisorsmfo.com/en/about"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:few visible family office|geo:?",
+  "name": "few visible Family Office",
+  "payload": {
+   "dedup_key": "name:few visible family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "few visible Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -45517,6 +46189,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:firm takes flight new family office|geo:?",
+  "name": "Firm Takes Flight New Family Office",
+  "payload": {
+   "dedup_key": "name:firm takes flight new family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "New Family Office Firm Takes Flight"
+   },
+   "identifiers": {},
+   "name": "Firm Takes Flight New Family Office",
+   "raw": {
+    "published": "2026-10-09T00:00:00.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "New Family Office Firm Takes Flight"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.familywealthreport.com/article.php/New-Family-Office-Firm-Takes-Flight-"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:firm to set up and manage a family office|geo:?",
   "name": "firm to set up and manage a Family Office",
   "payload": {
@@ -46038,6 +46734,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://linkedin.com/company/blackpearl-family-office"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:florida based family office|geo:?",
+  "name": "Florida-based Family Office",
+  "payload": {
+   "dedup_key": "name:florida based family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "The Ferrante Group"
+   },
+   "identifiers": {},
+   "name": "Florida-based Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "The Ferrante Group"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.theferrantegroup.com/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -47116,6 +47836,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:four principles shape how family office|geo:?",
+  "name": "Four principles shape how the Family Office",
+  "payload": {
+   "dedup_key": "name:four principles shape how family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Jake P. Noch Family Office, LLC"
+   },
+   "identifiers": {},
+   "name": "Four principles shape how the Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Jake P. Noch Family Office, LLC"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.jakepnoch.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:fox family office|geo:?",
   "name": "FOX Family Office",
   "payload": {
@@ -47184,6 +47928,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://cressetcapital.com/family-office/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:framework for understanding family office|geo:?",
+  "name": "Framework for Understanding Family Office",
+  "payload": {
+   "dedup_key": "name:framework for understanding family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "identifiers": {},
+   "name": "Framework for Understanding Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://wgfa.wharton.upenn.edu/wp-content/uploads/2020/04/Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
   },
   "source_class": "Web search (EXA)"
  },
@@ -48759,6 +49527,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:global multi family office|geo:?",
+  "name": "Global Multi Family Office",
+  "payload": {
+   "dedup_key": "name:global multi family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Xanara | About Us"
+   },
+   "identifiers": {},
+   "name": "Global Multi Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Xanara | About Us"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.xanaradvisors.com/about-us/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:global partnership family office|geo:?",
   "name": "Global Partnership Family Office",
   "payload": {
@@ -49538,6 +50330,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.privatewealthdaily.com/story/integrated-partners-launches-sigil-family-office-with-hired-team"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:group is a portugal based private family office|geo:?",
+  "name": "Group is a Portugal-based private Family Office",
+  "payload": {
+   "dedup_key": "name:group is a portugal based private family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Group is a Portugal-based private Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -51200,6 +52016,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.aleronfamily.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:home element pointe family office|geo:?",
+  "name": "Home - Element Pointe Family Office",
+  "payload": {
+   "dedup_key": "name:home element pointe family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Home - Element Pointe Family Office"
+   },
+   "identifiers": {},
+   "name": "Home - Element Pointe Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Home - Element Pointe Family Office"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.elementpointe.com/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -54775,6 +55615,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:investlin americana partners launches family office|geo:?",
+  "name": "InvestLin Americana Partners launches Family Office",
+  "payload": {
+   "dedup_key": "name:investlin americana partners launches family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Americana Partners launches family office group with $12.1B in assets — InvestLin"
+   },
+   "identifiers": {},
+   "name": "InvestLin Americana Partners launches Family Office",
+   "raw": {
+    "published": "2026-09-23T15:29:06.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Americana Partners launches family office group with $12.1B in assets — InvestLin"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://investlin.com/americana-partners-launches-family-office-group-with-121b-in-assets"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:investment a single family office|geo:?",
   "name": "Investment ... A single Family Office",
   "payload": {
@@ -55608,6 +56472,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:is a single family office|geo:?",
+  "name": "LLC is a single Family Office",
+  "payload": {
+   "dedup_key": "name:is a single family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Jake P. Noch Family Office, LLC"
+   },
+   "identifiers": {},
+   "name": "LLC is a single Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Jake P. Noch Family Office, LLC"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.jakepnoch.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:is private investment arm of kidd family office|geo:?",
   "name": "LLC is the private investment arm of the Kidd Family Office",
   "payload": {
@@ -56245,6 +57133,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.jaggifamilyoffice.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:jake p noch family office|geo:?",
+  "name": "Jake P. Noch Family Office",
+  "payload": {
+   "dedup_key": "name:jake p noch family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Jake P. Noch Family Office, LLC"
+   },
+   "identifiers": {},
+   "name": "Jake P. Noch Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Jake P. Noch Family Office, LLC"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.jakepnoch.com/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -56912,6 +57824,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.linkedin.com/in/richardjwolkowitz"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:jwl partners is a family office|geo:?",
+  "name": "JWL Partners is a Family Office",
+  "payload": {
+   "dedup_key": "name:jwl partners is a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "JWL Partners is a Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -58386,6 +59322,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:lazara capital advisors multi family office|geo:?",
+  "name": "Lazara Capital Advisors - Multi Family Office",
+  "payload": {
+   "dedup_key": "name:lazara capital advisors multi family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Lazara Capital Advisors - Multi Family Office"
+   },
+   "identifiers": {},
+   "name": "Lazara Capital Advisors - Multi Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Lazara Capital Advisors - Multi Family Office"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://lazara.in/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:le multi family office|geo:?",
   "name": "Le Multi Family Office",
   "payload": {
@@ -59097,6 +60057,30 @@
    "source_url": "https://asenaadvisors.com/blog/what-is-family-office"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:legal name jake p noch family office|geo:?",
+  "name": "Legal Name Jake P. Noch Family Office",
+  "payload": {
+   "dedup_key": "name:legal name jake p noch family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Jake P. Noch Family Office, LLC"
+   },
+   "identifiers": {},
+   "name": "Legal Name Jake P. Noch Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Jake P. Noch Family Office, LLC"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.jakepnoch.com/"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:lego dynasty launch new impact focused family office|geo:?",
@@ -60076,6 +61060,54 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:list was built family office|geo:?",
+  "name": "List Was Built Family Office",
+  "payload": {
+   "dedup_key": "name:list was built family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "List Was Built Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:literature on modern family office|geo:?",
+  "name": "Literature on the modern Family Office",
+  "payload": {
+   "dedup_key": "name:literature on modern family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "identifiers": {},
+   "name": "Literature on the modern Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://wgfa.wharton.upenn.edu/wp-content/uploads/2020/04/Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:llcs and family office|geo:?",
   "name": "LLCs and the Family Office",
   "payload": {
@@ -60546,6 +61578,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:lupine crest capital is a family office|geo:?",
+  "name": "Lupine Crest Capital is a Family Office",
+  "payload": {
+   "dedup_key": "name:lupine crest capital is a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Lupine Crest Capital is a Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -66459,6 +67515,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:offices by assets include single family office|geo:?",
+  "name": "offices by assets include Single Family Office",
+  "payload": {
+   "dedup_key": "name:offices by assets include single family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "2,000+ Direct-Investing Single Family Offices in the World"
+   },
+   "identifiers": {},
+   "name": "offices by assets include Single Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "2,000+ Direct-Investing Single Family Offices in the World"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://allfamilyoffices.com/databases/direct-investment-single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:offices compound manual even rockefeller family office|geo:?",
   "name": "Offices - Compound Manual Even the Rockefeller Family Office",
   "payload": {
@@ -66957,6 +68037,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:operates as a single family office|geo:?",
+  "name": "LLC operates as a single Family Office",
+  "payload": {
+   "dedup_key": "name:operates as a single family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Jake P. Noch Family Office, LLC"
+   },
+   "identifiers": {},
+   "name": "LLC operates as a single Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Jake P. Noch Family Office, LLC"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.jakepnoch.com/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -69649,6 +70753,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:portfolio filings of duquesne family office|geo:?",
+  "name": "Portfolio Filings of Duquesne Family Office",
+  "payload": {
+   "dedup_key": "name:portfolio filings of duquesne family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "13F Portfolio Filings of Duquesne Family Office LLC (Stanley Druckenmiller)"
+   },
+   "identifiers": {},
+   "name": "Portfolio Filings of Duquesne Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" SEC 13F filings",
+    "title": "13F Portfolio Filings of Duquesne Family Office LLC (Stanley Druckenmiller)"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://portfoliosavvy.com/investor/0001536411-duquesne-family-office-llc"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:portfolio filings standard family office|geo:?",
   "name": "Portfolio Filings. Standard Family Office",
   "payload": {
@@ -69835,6 +70963,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://slatestone.com/what-we-do/family-office-services/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:portugal family office|geo:?",
+  "name": "Portugal Family Office",
+  "payload": {
+   "dedup_key": "name:portugal family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Portugal Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -70120,6 +71272,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.linkedin.com/in/john-castrucci"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:president of family office|geo:?",
+  "name": "President of Family Office",
+  "payload": {
+   "dedup_key": "name:president of family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family offices, private investment companies & enterprises"
+   },
+   "identifiers": {},
+   "name": "President of Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Family offices, private investment companies & enterprises"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.privatebank.citibank.com/we-serve/family-offices"
   },
   "source_class": "Web search (EXA)"
  },
@@ -74021,6 +75197,78 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:rolex family office|geo:?",
+  "name": "Rolex Family Office",
+  "payload": {
+   "dedup_key": "name:rolex family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "identifiers": {},
+   "name": "Rolex Family Office",
+   "raw": {
+    "published": "2026-10-30T03:32:04.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://eufinance.news/rolex-heirs-establish-geneva-family-office-to-manage-founders-legacy-through-diversified-investments/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:rolex founder hans wilsdorf have established a family office|geo:?",
+  "name": "Rolex founder Hans Wilsdorf have established a Family Office",
+  "payload": {
+   "dedup_key": "name:rolex founder hans wilsdorf have established a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "identifiers": {},
+   "name": "Rolex founder Hans Wilsdorf have established a Family Office",
+   "raw": {
+    "published": "2026-10-30T03:32:04.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://eufinance.news/rolex-heirs-establish-geneva-family-office-to-manage-founders-legacy-through-diversified-investments/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:rolex heirs establish geneva family office|geo:?",
+  "name": "Rolex Heirs Establish Geneva Family Office",
+  "payload": {
+   "dedup_key": "name:rolex heirs establish geneva family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "identifiers": {},
+   "name": "Rolex Heirs Establish Geneva Family Office",
+   "raw": {
+    "published": "2026-10-30T03:32:04.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Rolex Heirs Establish Geneva Family Office to Manage Founder's Legacy Through Diversified Investments - EU Finance News"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://eufinance.news/rolex-heirs-establish-geneva-family-office-to-manage-founders-legacy-through-diversified-investments/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:rooted in a family office|geo:?",
   "name": "Rooted in a Family Office",
   "payload": {
@@ -74355,6 +75603,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:sachs was supposed to serve them like a family office|geo:?",
+  "name": "Sachs was supposed to serve them like a Family Office",
+  "payload": {
+   "dedup_key": "name:sachs was supposed to serve them like a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "NYC Fintech Launches Multifamily Office For Centimillionaires, Billionaires"
+   },
+   "identifiers": {},
+   "name": "Sachs was supposed to serve them like a Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "NYC Fintech Launches Multifamily Office For Centimillionaires, Billionaires"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.fa-mag.com/news/nyc-fintech-farther-launches-multi-family-office-for-centimillionaires--billionaires-86623.html"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:safo is a values based family office|geo:?",
   "name": "SAFO is a values-based Family Office",
   "payload": {
@@ -74542,6 +75814,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.sandspointcap.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:santa barbara management provides fractional family office|geo:?",
+  "name": "Santa Barbara Management provides fractional Family Office",
+  "payload": {
+   "dedup_key": "name:santa barbara management provides fractional family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Santa Barbara Management provides fractional Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -75377,6 +76673,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:see our family office|geo:?",
+  "name": "See our Family Office",
+  "payload": {
+   "dedup_key": "name:see our family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Multi Family Office in Mumbai | Alpha Capital"
+   },
+   "identifiers": {},
+   "name": "See our Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Multi Family Office in Mumbai | Alpha Capital"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.alphacapital.in/multi-family-office-in-mumbai/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:see where family office|geo:?",
   "name": "See where Family Office",
   "payload": {
@@ -75877,6 +77197,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.matterfamilyoffice.com/matter-family-office-ultra-high-net-worth-family-office/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:services expert advice for starting a family office|geo:?",
+  "name": "Services Expert advice for starting a Family Office",
+  "payload": {
+   "dedup_key": "name:services expert advice for starting a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Expert advice for starting a family office - Fidelity Institutional Wealth Management Services"
+   },
+   "identifiers": {},
+   "name": "Services Expert advice for starting a Family Office",
+   "raw": {
+    "published": "2025-03-28T09:05:03.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Expert advice for starting a family office - Fidelity Institutional Wealth Management Services"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://clearingcustody.fidelity.com/insights/topics/running-your-business/expert-advice-for-starting-a-family-office"
   },
   "source_class": "Web search (EXA)"
  },
@@ -76472,6 +77816,30 @@
    "source_url": "https://blog.asora.com/what-is-a-family-office"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:sfo or multi family office|geo:?",
+  "name": "SFO or multi Family Office",
+  "payload": {
+   "dedup_key": "name:sfo or multi family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "identifiers": {},
+   "name": "SFO or multi Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://wgfa.wharton.upenn.edu/wp-content/uploads/2020/04/Single-Family-Office-The-Art-of-effective-Wealth-Management.pdf"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:sfos like mousse partners and mars family office|geo:?",
@@ -78139,6 +79507,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:some families start with a multi family office|geo:?",
+  "name": "Some families start with a multi Family Office",
+  "payload": {
+   "dedup_key": "name:some families start with a multi family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Multi Family Office in Mumbai | Alpha Capital"
+   },
+   "identifiers": {},
+   "name": "Some families start with a multi Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Multi Family Office in Mumbai | Alpha Capital"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.alphacapital.in/multi-family-office-in-mumbai/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:some family office|geo:?",
   "name": "Some Family Office",
   "payload": {
@@ -79635,6 +81027,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:structure single family office|geo:?",
+  "name": "Structure Single Family Office",
+  "payload": {
+   "dedup_key": "name:structure single family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Jake P. Noch Family Office, LLC"
+   },
+   "identifiers": {},
+   "name": "Structure Single Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Jake P. Noch Family Office, LLC"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.jakepnoch.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:structure that runs a family office|geo:?",
   "name": "structure that runs a Family Office",
   "payload": {
@@ -80841,6 +82257,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://allfamilyoffices.com/family-office-investing-private-equity"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:texas family office|geo:?",
+  "name": "Texas Family Office",
+  "payload": {
+   "dedup_key": "name:texas family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Texas Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -84860,6 +86300,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:vbt family office|geo:?",
+  "name": "VBT Family Office",
+  "payload": {
+   "dedup_key": "name:vbt family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "VBT Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:vc investing and navigating family office|geo:?",
   "name": "VC investing and navigating Family Office",
   "payload": {
@@ -85525,6 +86989,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:watts advisors family office|geo:?",
+  "name": "Watts Advisors Family Office",
+  "payload": {
+   "dedup_key": "name:watts advisors family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Watts Advisors Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:wautier family office|geo:?",
   "name": "Wautier Family Office",
   "payload": {
@@ -85808,6 +87296,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.wefamilyoffices.com/wp-content/uploads/2024/03/WE-Family-Offices-LLC-Form-ADV-Part-2A-Brochure-March-20-2024.pdf"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:we believe that a family office|geo:?",
+  "name": "We believe that a Family Office",
+  "payload": {
+   "dedup_key": "name:we believe that a family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Lazara Capital Advisors - Multi Family Office"
+   },
+   "identifiers": {},
+   "name": "We believe that a Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Lazara Capital Advisors - Multi Family Office"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://lazara.in/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -86641,6 +88153,30 @@
    "source_url": "https://www.biltmorefamilyoffice.com/"
   },
   "source_class": "Web search (Serper)"
+ },
+ {
+  "dedup_key": "name:wealth arm extends that infrastructure to family office|geo:?",
+  "name": "wealth arm extends that infrastructure to Family Office",
+  "payload": {
+   "dedup_key": "name:wealth arm extends that infrastructure to family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "wealth arm extends that infrastructure to Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:wealth enterprise our independent family office|geo:?",
@@ -89513,6 +91049,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:work itself is quiet by design family office|geo:?",
+  "name": "work itself is quiet by design. The Family Office",
+  "payload": {
+   "dedup_key": "name:work itself is quiet by design family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Jake P. Noch Family Office, LLC"
+   },
+   "identifiers": {},
+   "name": "work itself is quiet by design. The Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Jake P. Noch Family Office, LLC"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.jakepnoch.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:working with a single family office|geo:?",
   "name": "Working with a single Family Office",
   "payload": {
@@ -89915,6 +91475,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.linkedin.com/in/richardjwolkowitz"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:years of family office|geo:?",
+  "name": "Years of Family Office",
+  "payload": {
+   "dedup_key": "name:years of family office|geo:?",
+   "discovered_at": "2026-12-05",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Lazara Capital Advisors - Multi Family Office"
+   },
+   "identifiers": {},
+   "name": "Years of Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Lazara Capital Advisors - Multi Family Office"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://lazara.in/"
   },
   "source_class": "Web search (EXA)"
  },
