@@ -22438,6 +22438,54 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:advisors institute helps wealth firms add family office|geo:?",
+  "name": "Advisors Institute helps wealth firms add Family Office",
+  "payload": {
+   "dedup_key": "name:advisors institute helps wealth firms add family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Advisors Institute helps wealth firms add Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:advisors institute supports this through family office|geo:?",
+  "name": "Advisors Institute supports this through Family Office",
+  "payload": {
+   "dedup_key": "name:advisors institute supports this through family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Advisors Institute supports this through Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:advisory differ from having a family office|geo:?",
   "name": "Advisory Differ From Having a Family Office",
   "payload": {
@@ -24277,6 +24325,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:amy parvaneh family office|geo:?",
+  "name": "Amy Parvaneh Family Office",
+  "payload": {
+   "dedup_key": "name:amy parvaneh family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Amy Parvaneh Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:analyze independent family office|geo:?",
   "name": "Analyze Independent Family Office",
   "payload": {
@@ -24917,6 +24989,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://multiinvest.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:applied to a hypothetical family office|geo:?",
+  "name": "Applied to a hypothetical Family Office",
+  "payload": {
+   "dedup_key": "name:applied to a hypothetical family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Private Equity: Single vs Multi-Family"
+   },
+   "identifiers": {},
+   "name": "Applied to a hypothetical Family Office",
+   "raw": {
+    "published": "2026-10-10T19:07:52.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Family Office Private Equity: Single vs Multi-Family"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.leverventure.com/learn/family-office-pe"
   },
   "source_class": "Web search (EXA)"
  },
@@ -27510,6 +27606,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:baratelli provides family office|geo:?",
+  "name": "Baratelli provides Family Office",
+  "payload": {
+   "dedup_key": "name:baratelli provides family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Baratelli Opens, Bringing a Public Company CFO's Discipline to Family Office Accounting and Bookkeeping"
+   },
+   "identifiers": {},
+   "name": "Baratelli provides Family Office",
+   "raw": {
+    "published": "2026-12-02T13:54:00.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Baratelli Opens, Bringing a Public Company CFO's Discipline to Family Office Accounting and Bookkeeping"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.prnewswire.com/news-releases/baratelli-opens-bringing-a-public-company-cfos-discipline-to-family-office-accounting-and-bookkeeping-302954927.html"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:bayshore global management is family office|geo:?",
   "name": "Bayshore Global Management is the Family Office",
   "payload": {
@@ -29440,6 +29560,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:brown is bullish about family office|geo:?",
+  "name": "Brown is bullish about the Family Office",
+  "payload": {
+   "dedup_key": "name:brown is bullish about family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Offices Emerge From Shadows To Win Hottest Deals"
+   },
+   "identifiers": {},
+   "name": "Brown is bullish about the Family Office",
+   "raw": {
+    "published": "2020-01-27T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Single Family Offices Emerge From Shadows To Win Hottest Deals"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.wealthbriefing.com/html/article.php?id=186161"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:bruce stewart to launch a family office|geo:?",
   "name": "Bruce Stewart to launch a Family Office",
   "payload": {
@@ -30650,6 +30794,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:can an ria become a multi family office|geo:?",
+  "name": "Can an RIA become a multi Family Office",
+  "payload": {
+   "dedup_key": "name:can an ria become a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Can an RIA become a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
@@ -32398,6 +32566,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:chanel abre family office|geo:?",
+  "name": "Chanel abre Family Office",
+  "payload": {
+   "dedup_key": "name:chanel abre family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Com US$ 43 bi, dono da Chanel abre family office na Suíça e prepara nova geração"
+   },
+   "identifiers": {},
+   "name": "Chanel abre Family Office",
+   "raw": {
+    "published": "2026-10-11T15:53:15.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Com US$ 43 bi, dono da Chanel abre family office na Suíça e prepara nova geração"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.bloomberglinea.com.br/2026/10/11/com-us-43-bi-dono-da-chanel-abre-family-office-na-suica-e-prepara-nova-geracao/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:changed in independent family office|geo:?",
   "name": "changed in Independent Family Office",
   "payload": {
@@ -34013,6 +34205,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:comprehensive reporting through regular family office|geo:?",
+  "name": "Comprehensive reporting through regular Family Office",
+  "payload": {
+   "dedup_key": "name:comprehensive reporting through regular family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Multi Family Office | Inpact Wealth Advisors"
+   },
+   "identifiers": {},
+   "name": "Comprehensive reporting through regular Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Multi Family Office | Inpact Wealth Advisors"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://inpactwealth.com/multi-family-office.php"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:concentrated family office|geo:?",
   "name": "Concentrated Family Office",
   "payload": {
@@ -34680,6 +34896,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:coordinated advice our family office|geo:?",
+  "name": "Coordinated Advice Our Family Office",
+  "payload": {
+   "dedup_key": "name:coordinated advice our family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Management - Boca Raton FL |Financial Advisor |Investment Management |Ulin & Co"
+   },
+   "identifiers": {},
+   "name": "Coordinated Advice Our Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Family Office Management - Boca Raton FL |Financial Advisor |Investment Management |Ulin & Co"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://ulinwealth.com/wealth-management-firm-boca-raton/financial-advisor-family-office-solutions/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:coordinated team of family office|geo:?",
   "name": "coordinated team of Family Office",
   "payload": {
@@ -34890,6 +35130,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.familyoffice.com/family-office-quick-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:cost of operating a single family office|geo:?",
+  "name": "cost of operating a single Family Office",
+  "payload": {
+   "dedup_key": "name:cost of operating a single family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "cost of operating a single Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
@@ -35201,6 +35465,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://clearingcustody.fidelity.com/insights/topics/running-your-business/expert-advice-for-starting-a-family-office"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:creating a multi family office|geo:?",
+  "name": "Creating a Multi Family Office",
+  "payload": {
+   "dedup_key": "name:creating a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Creating a Multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
@@ -35960,6 +36248,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.openvc.app/investor-lists/family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:darmen group provides outsourced family office|geo:?",
+  "name": "Darmen Group provides outsourced Family Office",
+  "payload": {
+   "dedup_key": "name:darmen group provides outsourced family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "Darmen Group provides outsourced Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -39185,6 +39497,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:do i explain a multi family office|geo:?",
+  "name": "do I explain a multi Family Office",
+  "payload": {
+   "dedup_key": "name:do i explain a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "do I explain a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:do i get started with your family office|geo:?",
   "name": "do I get started with your Family Office",
   "payload": {
@@ -39209,6 +39545,78 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:do i hire a family office|geo:?",
+  "name": "do I hire a Family Office",
+  "payload": {
+   "dedup_key": "name:do i hire a family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "do I hire a Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:do i onboard a new family into a family office|geo:?",
+  "name": "do I onboard a new family into a Family Office",
+  "payload": {
+   "dedup_key": "name:do i onboard a new family into a family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "do I onboard a new family into a Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:do i set up governance for a family office|geo:?",
+  "name": "do I set up governance for a Family Office",
+  "payload": {
+   "dedup_key": "name:do i set up governance for a family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "do I set up governance for a Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:do i start a family office|geo:?",
   "name": "do I start a Family Office",
   "payload": {
@@ -39229,6 +39637,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.bernstein.com/who-we-advise/family-office-wealth-management-services.html"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:do i start a multi family office|geo:?",
+  "name": "do I start a multi Family Office",
+  "payload": {
+   "dedup_key": "name:do i start a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "do I start a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
@@ -39278,6 +39710,30 @@
    "source_url": "https://www.wefamilyoffices.com/"
   },
   "source_class": "Web search (Serper)"
+ },
+ {
+  "dedup_key": "name:do you build a multi family office|geo:?",
+  "name": "do you build a multi Family Office",
+  "payload": {
+   "dedup_key": "name:do you build a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "do you build a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:do you build right team for your family office|geo:?",
@@ -39495,6 +39951,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:does a multi family office|geo:?",
+  "name": "does a multi Family Office",
+  "payload": {
+   "dedup_key": "name:does a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "does a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:does a single family office|geo:?",
   "name": "Does a single Family Office",
   "payload": {
@@ -39609,6 +40089,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://familyofficelist.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:does bill payment matter in a family office|geo:?",
+  "name": "does bill payment matter in a Family Office",
+  "payload": {
+   "dedup_key": "name:does bill payment matter in a family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "does bill payment matter in a Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
@@ -40946,6 +41450,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:emea region s single family office|geo:?",
+  "name": "EMEA region's single Family Office",
+  "payload": {
+   "dedup_key": "name:emea region s single family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Offices Emerge From Shadows To Win Hottest Deals"
+   },
+   "identifiers": {},
+   "name": "EMEA region's single Family Office",
+   "raw": {
+    "published": "2020-01-27T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Single Family Offices Emerge From Shadows To Win Hottest Deals"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.wealthbriefing.com/html/article.php?id=186161"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:emerging family office|geo:?",
   "name": "Emerging Family Office",
   "payload": {
@@ -40990,6 +41518,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.emersonfo.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:emigrant builds out family office|geo:?",
+  "name": "Emigrant Builds Out Family Office",
+  "payload": {
+   "dedup_key": "name:emigrant builds out family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Emigrant Builds Out Family Office Capabilities With Acquisition"
+   },
+   "identifiers": {},
+   "name": "Emigrant Builds Out Family Office",
+   "raw": {
+    "published": "2026-03-05T00:00:00.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Emigrant Builds Out Family Office Capabilities With Acquisition"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.familywealthreport.com/article.php/Emigrant-Builds-Out-Family-Office-Capabilities-With-Acquisition"
   },
   "source_class": "Web search (EXA)"
  },
@@ -44004,6 +44556,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:family office concierge services and family office|geo:?",
+  "name": "Family office concierge services and Family Office",
+  "payload": {
+   "dedup_key": "name:family office concierge services and family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Family office concierge services and Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:family office consultants somers partnership family office|geo:?",
   "name": "Family Office Consultants - Somers Partnership Family Office",
   "payload": {
@@ -46452,6 +47028,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:firms also ask about difference between family office|geo:?",
+  "name": "Firms also ask about the difference between Family Office",
+  "payload": {
+   "dedup_key": "name:firms also ask about difference between family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Firms also ask about the difference between Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:firms ranked by aum family office|geo:?",
   "name": "Firms Ranked by AUM Family Office",
   "payload": {
@@ -48076,6 +48676,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:fractional model makes family office|geo:?",
+  "name": "fractional model makes Family Office",
+  "payload": {
+   "dedup_key": "name:fractional model makes family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "fractional model makes Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:framework for understanding family office|geo:?",
   "name": "Framework for Understanding Family Office",
   "payload": {
@@ -49075,6 +49699,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:generational family office|geo:?",
+  "name": "generational Family Office",
+  "payload": {
+   "dedup_key": "name:generational family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Tarsadia Investments | Multi-Strategy Investor"
+   },
+   "identifiers": {},
+   "name": "generational Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Tarsadia Investments | Multi-Strategy Investor"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.tarsadia.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:geneva and zurich firm provides family office|geo:?",
   "name": "Geneva and Zurich. The firm provides Family Office",
   "payload": {
@@ -49884,6 +50532,30 @@
    "source_url": "https://altss.com/profile/goelet-family-office"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:gold storage in family office|geo:?",
+  "name": "Gold Storage in Family Office",
+  "payload": {
+   "dedup_key": "name:gold storage in family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Evertern Wealth Taps Vontobel for Swiss Banking, Gold Storage in Family Office Expansion — InvestLin"
+   },
+   "identifiers": {},
+   "name": "Gold Storage in Family Office",
+   "raw": {
+    "published": "2026-07-02T15:09:44.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Evertern Wealth Taps Vontobel for Swiss Banking, Gold Storage in Family Office Expansion — InvestLin"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://investlin.com/evertern-wealth-taps-vontobel-for-swiss-banking-gold-storage-in-family-office-expansion"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:goldman sachs family office|geo:?",
@@ -52899,6 +53571,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:i am here today to give an overview of family office|geo:?",
+  "name": "I am here today to give an overview of the Family Office",
+  "payload": {
+   "dedup_key": "name:i am here today to give an overview of family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "The Family Office Landscape: Overview of Models, Services, and ..."
+   },
+   "identifiers": {},
+   "name": "I am here today to give an overview of the Family Office",
+   "raw": {
+    "published": "2026-05-19T12:52:12.000Z",
+    "query": "\"family office\" investment firm",
+    "title": "The Family Office Landscape: Overview of Models, Services, and ..."
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://actecfoundation.org/podcasts/family-office-landscape-models-services-options/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:i am honored to join family office|geo:?",
   "name": "I am honored to join the Family Office",
   "payload": {
@@ -53448,6 +54144,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:i would like to do today is review family office|geo:?",
+  "name": "I would like to do today is review the Family Office",
+  "payload": {
+   "dedup_key": "name:i would like to do today is review family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "The 4 Types of Family Office Investors and Which Are Likely to Close a Deal"
+   },
+   "identifiers": {},
+   "name": "I would like to do today is review the Family Office",
+   "raw": {
+    "published": "2020-06-02T16:07:41.000Z",
+    "query": "\"single family office\" investor",
+    "title": "The 4 Types of Family Office Investors and Which Are Likely to Close a Deal"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://masource.org/education/articles/types-of-family-office-investors/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:i would say most managers that convert to a family office|geo:?",
   "name": "I would say. Most managers that convert to a Family Office",
   "payload": {
@@ -53846,6 +54566,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://legacybridgepfo.com/multi-family-office/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:if you are working out how to build a multi family office|geo:?",
+  "name": "If you are working out how to build a multi Family Office",
+  "payload": {
+   "dedup_key": "name:if you are working out how to build a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "If you are working out how to build a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
@@ -54567,6 +55311,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:in life sciences and healthcare family office|geo:?",
+  "name": "In Life Sciences and Healthcare Family Office",
+  "payload": {
+   "dedup_key": "name:in life sciences and healthcare family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Private Equity: Single vs Multi-Family"
+   },
+   "identifiers": {},
+   "name": "In Life Sciences and Healthcare Family Office",
+   "raw": {
+    "published": "2026-10-10T19:07:52.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Family Office Private Equity: Single vs Multi-Family"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.leverventure.com/learn/family-office-pe"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:in news family office|geo:?",
   "name": "In The News Family Office",
   "payload": {
@@ -54657,6 +55425,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://familycapitalblog.com/posts/wertheimer-chanel-family-office/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:in ubs global family office|geo:?",
+  "name": "In the UBS Global Family Office",
+  "payload": {
+   "dedup_key": "name:in ubs global family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Private Equity: Single vs Multi-Family"
+   },
+   "identifiers": {},
+   "name": "In the UBS Global Family Office",
+   "raw": {
+    "published": "2026-10-10T19:07:52.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Family Office Private Equity: Single vs Multi-Family"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.leverventure.com/learn/family-office-pe"
   },
   "source_class": "Web search (EXA)"
  },
@@ -55282,6 +56074,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:inpact wealth advisors multi family office|geo:?",
+  "name": "Inpact Wealth Advisors Multi Family Office",
+  "payload": {
+   "dedup_key": "name:inpact wealth advisors multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Multi Family Office | Inpact Wealth Advisors"
+   },
+   "identifiers": {},
+   "name": "Inpact Wealth Advisors Multi Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Multi Family Office | Inpact Wealth Advisors"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://inpactwealth.com/multi-family-office.php"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:insight family office|geo:?",
   "name": "Insight Family Office",
   "payload": {
@@ -55374,6 +56190,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://destinyfamilyoffice.com/about-tom-ruggie/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:institute offers recruiting and coaching for family office|geo:?",
+  "name": "Institute offers recruiting and coaching for Family Office",
+  "payload": {
+   "dedup_key": "name:institute offers recruiting and coaching for family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Institute offers recruiting and coaching for Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
@@ -58092,6 +58932,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:kamin of chicago provides an overview of family office|geo:?",
+  "name": "Kamin of Chicago provides an overview of the Family Office",
+  "payload": {
+   "dedup_key": "name:kamin of chicago provides an overview of family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "The Family Office Landscape: Overview of Models, Services, and ..."
+   },
+   "identifiers": {},
+   "name": "Kamin of Chicago provides an overview of the Family Office",
+   "raw": {
+    "published": "2026-05-19T12:52:12.000Z",
+    "query": "\"family office\" investment firm",
+    "title": "The Family Office Landscape: Overview of Models, Services, and ..."
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://actecfoundation.org/podcasts/family-office-landscape-models-services-options/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:kapil family office|geo:?",
   "name": "Kapil Family Office",
   "payload": {
@@ -59801,6 +60665,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:leading firm for family office|geo:?",
+  "name": "leading firm for Family Office",
+  "payload": {
+   "dedup_key": "name:leading firm for family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "leading firm for Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:leading practices for family office|geo:?",
   "name": "Leading practices for Family Office",
   "payload": {
@@ -60039,6 +60927,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:learn more in our article on a family office|geo:?",
+  "name": "Learn more in our article on a Family Office",
+  "payload": {
+   "dedup_key": "name:learn more in our article on a family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Learn more in our article on a Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:learn proven strategies to reach your family office|geo:?",
   "name": "Learn proven strategies to reach your Family Office",
   "payload": {
@@ -60082,6 +60994,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.stephens.com/investment-banking/family-office-advisory"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:learning how to build a multi family office|geo:?",
+  "name": "Learning How to Build a Multi Family Office",
+  "payload": {
+   "dedup_key": "name:learning how to build a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Learning How to Build a Multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
@@ -61086,6 +62022,30 @@
    "source_url": "https://www.linkedin.com/company/bmofamilyoffice"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:linkedin cita um family office|geo:?",
+  "name": "LinkedIn cita um Family Office",
+  "payload": {
+   "dedup_key": "name:linkedin cita um family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Com US$ 43 bi, dono da Chanel abre family office na Suíça e prepara nova geração"
+   },
+   "identifiers": {},
+   "name": "LinkedIn cita um Family Office",
+   "raw": {
+    "published": "2026-10-11T15:53:15.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Com US$ 43 bi, dono da Chanel abre family office na Suíça e prepara nova geração"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.bloomberglinea.com.br/2026/10/11/com-us-43-bi-dono-da-chanel-abre-family-office-na-suica-e-prepara-nova-geracao/"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:linkedin members who ve listed family office|geo:?",
@@ -63061,6 +64021,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:many families should a multi family office|geo:?",
+  "name": "many families should a multi Family Office",
+  "payload": {
+   "dedup_key": "name:many families should a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "many families should a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:many firms claim to offer family office|geo:?",
   "name": "Many firms claim to offer Family Office",
   "payload": {
@@ -64725,6 +65709,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:most are led by a family office|geo:?",
+  "name": "Most are led by a Family Office",
+  "payload": {
+   "dedup_key": "name:most are led by a family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Most are led by a Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:most common family office|geo:?",
   "name": "most common Family Office",
   "payload": {
@@ -65338,6 +66346,30 @@
    "source_url": "https://tfoa.info/single-family-office"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:much money do you need to start a family office|geo:?",
+  "name": "much money do you need to start a Family Office",
+  "payload": {
+   "dedup_key": "name:much money do you need to start a family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "much money do you need to start a Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:multi family office faqs fintrx is a unified family office|geo:?",
@@ -67989,6 +69021,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.privatebank.citibank.com/doc/family-office/A-guide-to-establishing-a-family-office.pdf.coredownload.pdf"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:often when we hear term family office|geo:?",
+  "name": "Often when we hear the term Family Office",
+  "payload": {
+   "dedup_key": "name:often when we hear term family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "The Family Office Landscape: Overview of Models, Services, and ..."
+   },
+   "identifiers": {},
+   "name": "Often when we hear the term Family Office",
+   "raw": {
+    "published": "2026-05-19T12:52:12.000Z",
+    "query": "\"family office\" investment firm",
+    "title": "The Family Office Landscape: Overview of Models, Services, and ..."
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://actecfoundation.org/podcasts/family-office-landscape-models-services-options/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -74772,6 +75828,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:rias grow into a multi family office|geo:?",
+  "name": "RIAs grow into a multi Family Office",
+  "payload": {
+   "dedup_key": "name:rias grow into a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "RIAs grow into a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:rias looking to build or scale family office|geo:?",
   "name": "RIAs looking to build or scale Family Office",
   "payload": {
@@ -77105,6 +78185,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:select advisors institute how to build a multi family office|geo:?",
+  "name": "Select Advisors Institute How to Build a Multi Family Office",
+  "payload": {
+   "dedup_key": "name:select advisors institute how to build a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Select Advisors Institute How to Build a Multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:select clients robertson stephens launches family office|geo:?",
   "name": "Select Clients Robertson Stephens Launches Family Office",
   "payload": {
@@ -77561,6 +78665,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:services does a multi family office|geo:?",
+  "name": "services does a multi Family Office",
+  "payload": {
+   "dedup_key": "name:services does a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "services does a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:services does matter family office|geo:?",
   "name": "Services Does Matter Family Office",
   "payload": {
@@ -77748,6 +78876,30 @@
    "source_url": "https://smartadvisormatch.com/advisor-firm-network/new-york/alcala-multi-family-office-325214"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:services should a multi family office|geo:?",
+  "name": "Services Should a Multi Family Office",
+  "payload": {
+   "dedup_key": "name:services should a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Services Should a Multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:set up a family office|geo:?",
@@ -78558,6 +79710,54 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:should a multi family office|geo:?",
+  "name": "should a multi Family Office",
+  "payload": {
+   "dedup_key": "name:should a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "should a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:should i approach a newly formed family office|geo:?",
+  "name": "should I approach a newly formed Family Office",
+  "payload": {
+   "dedup_key": "name:should i approach a newly formed family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Newly Formed Family Offices List"
+   },
+   "identifiers": {},
+   "name": "should I approach a newly formed Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" established new firm",
+    "title": "Newly Formed Family Offices List"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://familyofficelist.com/lists/newly-formed-family-offices-list/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:should i consider using a family office|geo:?",
   "name": "should I consider using a Family Office",
   "payload": {
@@ -78626,6 +79826,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.privatebank.citibank.com/doc/family-office/A-guide-to-establishing-a-family-office.pdf.coredownload.pdf"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:should my ria add family office|geo:?",
+  "name": "Should my RIA add Family Office",
+  "payload": {
+   "dedup_key": "name:should my ria add family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Should my RIA add Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
@@ -79149,6 +80373,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.smpfinancial.com/research-pdfs/european-family-offices-compendium-v17/pdfFile.pdf"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:single family offices can also structure their family office|geo:?",
+  "name": "Single-family offices can also structure their Family Office",
+  "payload": {
+   "dedup_key": "name:single family offices can also structure their family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "The Family Office Landscape: Overview of Models, Services, and ..."
+   },
+   "identifiers": {},
+   "name": "Single-family offices can also structure their Family Office",
+   "raw": {
+    "published": "2026-05-19T12:52:12.000Z",
+    "query": "\"family office\" investment firm",
+    "title": "The Family Office Landscape: Overview of Models, Services, and ..."
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://actecfoundation.org/podcasts/family-office-landscape-models-services-options/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -80413,6 +81661,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:staff does a multi family office|geo:?",
+  "name": "staff does a multi Family Office",
+  "payload": {
+   "dedup_key": "name:staff does a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "staff does a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:staff responses to questions about family office|geo:?",
   "name": "Staff Responses to Questions About the Family Office",
   "payload": {
@@ -81318,6 +82590,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:strong family office|geo:?",
+  "name": "strong Family Office",
+  "payload": {
+   "dedup_key": "name:strong family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "strong Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:strong foundation family office|geo:?",
   "name": "Strong Foundation - The Family Office",
   "payload": {
@@ -81386,6 +82682,30 @@
    "source_url": "https://workerscomplawattorney.com/what-is-a-family-office-fund-and-how-does-it-work"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:structure for a multi family office|geo:?",
+  "name": "structure for a multi Family Office",
+  "payload": {
+   "dedup_key": "name:structure for a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "structure for a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:structure of a family office|geo:?",
@@ -85068,6 +86388,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:types of family office|geo:?",
+  "name": "Types of Family Office",
+  "payload": {
+   "dedup_key": "name:types of family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "The 4 Types of Family Office Investors and Which Are Likely to Close a Deal"
+   },
+   "identifiers": {},
+   "name": "Types of Family Office",
+   "raw": {
+    "published": "2020-06-02T16:07:41.000Z",
+    "query": "\"single family office\" investor",
+    "title": "The 4 Types of Family Office Investors and Which Are Likely to Close a Deal"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://masource.org/education/articles/types-of-family-office-investors/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:typical check size for a family office|geo:?",
   "name": "typical check size for a Family Office",
   "payload": {
@@ -85519,6 +86863,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.wealthbriefing.com/html/printarticle.php?id=198490"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:ulin family office|geo:?",
+  "name": "Ulin & Co Family Office",
+  "payload": {
+   "dedup_key": "name:ulin family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Management - Boca Raton FL |Financial Advisor |Investment Management |Ulin & Co"
+   },
+   "identifiers": {},
+   "name": "Ulin & Co Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Family Office Management - Boca Raton FL |Financial Advisor |Investment Management |Ulin & Co"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://ulinwealth.com/wealth-management-firm-boca-raton/financial-advisor-family-office-solutions/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -86133,6 +87501,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:us and canada us family office|geo:?",
+  "name": "US and Canada. The US Family Office",
+  "payload": {
+   "dedup_key": "name:us and canada us family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Offices Emerge From Shadows To Win Hottest Deals"
+   },
+   "identifiers": {},
+   "name": "US and Canada. The US Family Office",
+   "raw": {
+    "published": "2020-01-27T00:00:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Single Family Offices Emerge From Shadows To Win Hottest Deals"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.wealthbriefing.com/html/article.php?id=186161"
   },
   "source_class": "Web search (EXA)"
  },
@@ -87112,6 +88504,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:vs multi family family office|geo:?",
+  "name": "vs Multi-Family Family Office",
+  "payload": {
+   "dedup_key": "name:vs multi family family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Private Equity: Single vs Multi-Family"
+   },
+   "identifiers": {},
+   "name": "vs Multi-Family Family Office",
+   "raw": {
+    "published": "2026-10-10T19:07:52.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Family Office Private Equity: Single vs Multi-Family"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.leverventure.com/learn/family-office-pe"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:w hat is family office|geo:?",
   "name": "W hat Is Family Office",
   "payload": {
@@ -87824,6 +89240,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.globenewswire.com/news-release/2026/07/13/3326294/0/en/Family-Office-Partners-Expands-into-Houston-with-Addition-of-Patrick-Keller-and-Andrew-C-Keller.html"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:we call this an embedded family office|geo:?",
+  "name": "We call this an Embedded Family Office",
+  "payload": {
+   "dedup_key": "name:we call this an embedded family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "The Family Office Landscape: Overview of Models, Services, and ..."
+   },
+   "identifiers": {},
+   "name": "We call this an Embedded Family Office",
+   "raw": {
+    "published": "2026-05-19T12:52:12.000Z",
+    "query": "\"family office\" investment firm",
+    "title": "The Family Office Landscape: Overview of Models, Services, and ..."
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://actecfoundation.org/podcasts/family-office-landscape-models-services-options/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -88749,6 +90189,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.wreninvestmentoffice.com/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:wealth management and pimco s ria and family office|geo:?",
+  "name": "Wealth Management and PIMCO's RIA and Family Office",
+  "payload": {
+   "dedup_key": "name:wealth management and pimco s ria and family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Wealth Management and PIMCO's RIA and Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
@@ -90409,6 +91873,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:who can help me design a family office|geo:?",
+  "name": "Who can help me design a Family Office",
+  "payload": {
+   "dedup_key": "name:who can help me design a family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Who can help me design a Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:who does matter family office|geo:?",
   "name": "Who Does Matter Family Office",
   "payload": {
@@ -90596,6 +92084,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://venturemage.com/family-office-investors"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:who runs a multi family office|geo:?",
+  "name": "Who runs a multi Family Office",
+  "payload": {
+   "dedup_key": "name:who runs a multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "Who runs a multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
@@ -91501,6 +93013,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://mundo.expert/en/BlogNews/The-Money-Machine-Multi-family-office-advisory"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:work for family offices includes multi family office|geo:?",
+  "name": "work for family offices includes multi Family Office",
+  "payload": {
+   "dedup_key": "name:work for family offices includes multi family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "identifiers": {},
+   "name": "work for family offices includes multi Family Office",
+   "raw": {
+    "published": "2026-10-09T15:18:56.000Z",
+    "query": "\"multi family office\" advisor",
+    "title": "How to Build a Multi Family Office: A Plain Guide for Advisory Firm Leaders | Select Advisors Institute"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.selectadvisorsinstitute.com/our-perspective/how-to-build-a-multi-family-office-guide"
   },
   "source_class": "Web search (EXA)"
  },
