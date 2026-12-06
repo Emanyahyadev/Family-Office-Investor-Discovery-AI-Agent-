@@ -25040,6 +25040,30 @@
   "source_class": "Web search (Tavily)"
  },
  {
+  "dedup_key": "name:approach to family office|geo:?",
+  "name": "approach to Family Office",
+  "payload": {
+   "dedup_key": "name:approach to family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Services: Advisory, Wealth Planning Solutions"
+   },
+   "identifiers": {},
+   "name": "approach to Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"multi family office\" advisor",
+    "title": "Family Office Services: Advisory, Wealth Planning Solutions"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.pbig.ml.com/solutions/family-office.html"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:approaching a family office|geo:?",
   "name": "Approaching a Family Office",
   "payload": {
@@ -29536,6 +29560,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:bringing a public cfo s discipline to family office|geo:?",
+  "name": "Bringing a Public Company CFO's Discipline to Family Office",
+  "payload": {
+   "dedup_key": "name:bringing a public cfo s discipline to family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Baratelli Opens, Bringing a Public Company CFO's Discipline to Family Office Accounting and Bookkeeping"
+   },
+   "identifiers": {},
+   "name": "Bringing a Public Company CFO's Discipline to Family Office",
+   "raw": {
+    "published": "2026-12-02T13:54:00.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Baratelli Opens, Bringing a Public Company CFO's Discipline to Family Office Accounting and Bookkeeping"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.prnewswire.com/news-releases/baratelli-opens-bringing-a-public-company-cfos-discipline-to-family-office-accounting-and-bookkeeping-302954927.html"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:bringing family office|geo:?",
   "name": "Bringing the Family Office",
   "payload": {
@@ -32395,6 +32443,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:cfo and controller and a former family office|geo:?",
+  "name": "CFO and controller and a former Family Office",
+  "payload": {
+   "dedup_key": "name:cfo and controller and a former family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Baratelli Opens, Bringing a Public Company CFO's Discipline to Family Office Accounting and Bookkeeping"
+   },
+   "identifiers": {},
+   "name": "CFO and controller and a former Family Office",
+   "raw": {
+    "published": "2026-12-02T13:54:00.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Baratelli Opens, Bringing a Public Company CFO's Discipline to Family Office Accounting and Bookkeeping"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.prnewswire.com/news-releases/baratelli-opens-bringing-a-public-company-cfos-discipline-to-family-office-accounting-and-bookkeeping-302954927.html"
   },
   "source_class": "Web search (EXA)"
  },
@@ -38852,6 +38924,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://dfxintel.com/family-offices/offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:dfx intelligence family office|geo:?",
+  "name": "DFX Intelligence Family Office",
+  "payload": {
+   "dedup_key": "name:dfx intelligence family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Intelligence | DFX Intelligence"
+   },
+   "identifiers": {},
+   "name": "DFX Intelligence Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Family Office Intelligence | DFX Intelligence"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://dfxintel.com/family-offices"
   },
   "source_class": "Web search (EXA)"
  },
@@ -45594,6 +45690,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:fgp family office|geo:?",
+  "name": "FGP Family Office",
+  "payload": {
+   "dedup_key": "name:fgp family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "El consejero delegado de Greenalia crea una sociedad para la gestión del patrimonio familiar"
+   },
+   "identifiers": {},
+   "name": "FGP Family Office",
+   "raw": {
+    "published": "2026-08-31T16:25:06.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "El consejero delegado de Greenalia crea una sociedad para la gestión del patrimonio familiar"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://diariodia.es/2026/08/31/el-consejero-delegado-de-greenalia-crea-una-sociedad-para-la-gestion-del-patrimonio-familiar/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -60809,6 +60929,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:learn about family office|geo:?",
+  "name": "Learn about Family Office",
+  "payload": {
+   "dedup_key": "name:learn about family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Best Practices for Setting Up a Single-Family Office"
+   },
+   "identifiers": {},
+   "name": "Learn about Family Office",
+   "raw": {
+    "published": "2025-09-19T15:22:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Best Practices for Setting Up a Single-Family Office"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.usbank.com/wealth-management/financial-perspectives/financial-planning/family-office/single-family-office.html"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:learn how a family office|geo:?",
   "name": "Learn how a Family Office",
   "payload": {
@@ -62118,6 +62262,54 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:lionrock capital is a singapore based single family office|geo:?",
+  "name": "Lionrock Capital is a Singapore based single Family Office",
+  "payload": {
+   "dedup_key": "name:lionrock capital is a singapore based single family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "lionrock capital"
+   },
+   "identifiers": {},
+   "name": "Lionrock Capital is a Singapore based single Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "lionrock capital"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://linkedin.com/company/lionrock-capital"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:lionrock capital is a single family office|geo:?",
+  "name": "LionRock Capital is a single Family Office",
+  "payload": {
+   "dedup_key": "name:lionrock capital is a single family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "lionrock capital"
+   },
+   "identifiers": {},
+   "name": "LionRock Capital is a single Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "lionrock capital"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://linkedin.com/company/lionrock-capital"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:liqid is cooperating with family office|geo:?",
   "name": "Liqid is cooperating with the Family Office",
   "payload": {
@@ -63398,6 +63590,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.matterfamilyoffice.com/matter-family-office-ultra-high-net-worth-family-office/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:makes our family office|geo:?",
+  "name": "Makes Our Family Office",
+  "payload": {
+   "dedup_key": "name:makes our family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Wealth Management | Mercer Advisors"
+   },
+   "identifiers": {},
+   "name": "Makes Our Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Family Office Wealth Management | Mercer Advisors"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.merceradvisors.com/why-us/family-office/"
   },
   "source_class": "Web search (EXA)"
  },
@@ -64756,6 +64972,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:mercer advisors family office|geo:?",
+  "name": "Mercer Advisors Family Office",
+  "payload": {
+   "dedup_key": "name:mercer advisors family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Wealth Management | Mercer Advisors"
+   },
+   "identifiers": {},
+   "name": "Mercer Advisors Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"family office\" investment firm",
+    "title": "Family Office Wealth Management | Mercer Advisors"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.merceradvisors.com/why-us/family-office/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:mercer works with family office|geo:?",
   "name": "Mercer works with the Family Office",
   "payload": {
@@ -66036,6 +66276,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://www.businessoffashion.com/news/luxury/hermes-billionaires-family-office-quietly-starts-new-offshoot/"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:moved in family office|geo:?",
+  "name": "moved in Family Office",
+  "payload": {
+   "dedup_key": "name:moved in family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Family Office Intelligence | DFX Intelligence"
+   },
+   "identifiers": {},
+   "name": "moved in Family Office",
+   "raw": {
+    "published": null,
+    "query": "\"single family office\" investor",
+    "title": "Family Office Intelligence | DFX Intelligence"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://dfxintel.com/family-offices"
   },
   "source_class": "Web search (EXA)"
  },
@@ -79568,6 +79832,30 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:she also said family office|geo:?",
+  "name": "She also said the Family Office",
+  "payload": {
+   "dedup_key": "name:she also said family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Navya Naveli Nanda’s venture to back deeptech, frontier tech ambitions — Times India"
+   },
+   "identifiers": {},
+   "name": "She also said the Family Office",
+   "raw": {
+    "published": "2026-10-06T14:16:54.000Z",
+    "query": "\"family office\" established new firm",
+    "title": "Navya Naveli Nanda’s venture to back deeptech, frontier tech ambitions — Times India"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://timesindia.in/technology/navya-naveli-nandas-venture-to-back-deeptech-frontier-tech-ambitions-q069r0"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
   "dedup_key": "name:sheikh holdings is a uk based private family office|geo:?",
   "name": "Sheikh Holdings is a UK-based private Family Office",
   "payload": {
@@ -83628,6 +83916,30 @@
    "source_url": "https://www.holdingschannel.com/13f/family-office-research-llc-top-holdings"
   },
   "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:take time to create your family office|geo:?",
+  "name": "Take the time to create your Family Office",
+  "payload": {
+   "dedup_key": "name:take time to create your family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Best Practices for Setting Up a Single-Family Office"
+   },
+   "identifiers": {},
+   "name": "Take the time to create your Family Office",
+   "raw": {
+    "published": "2025-09-19T15:22:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Best Practices for Setting Up a Single-Family Office"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.usbank.com/wealth-management/financial-perspectives/financial-planning/family-office/single-family-office.html"
+  },
+  "source_class": "Web search (EXA)"
  },
  {
   "dedup_key": "name:talpion is a new york based single family office|geo:?",
@@ -92489,6 +92801,30 @@
    },
    "source_class": "Web search (EXA)",
    "source_url": "https://advisors.ubs.com/mediahandler/media/704987/Building%20a%20Family%20Office%20to%20Steward%20Family%20Wealth%20and%20Values.pdf"
+  },
+  "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:will we use our family office|geo:?",
+  "name": "Will we use our Family Office",
+  "payload": {
+   "dedup_key": "name:will we use our family office|geo:?",
+   "discovered_at": "2026-12-06",
+   "discovery_sources": [
+    "Web search (EXA)"
+   ],
+   "hints": {
+    "from_headline": "Best Practices for Setting Up a Single-Family Office"
+   },
+   "identifiers": {},
+   "name": "Will we use our Family Office",
+   "raw": {
+    "published": "2025-09-19T15:22:00.000Z",
+    "query": "\"single family office\" investor",
+    "title": "Best Practices for Setting Up a Single-Family Office"
+   },
+   "source_class": "Web search (EXA)",
+   "source_url": "https://www.usbank.com/wealth-management/financial-perspectives/financial-planning/family-office/single-family-office.html"
   },
   "source_class": "Web search (EXA)"
  },
