@@ -10903,6 +10903,42 @@
   "source_class": "SEC IAPD / Form ADV (investment-adviser registration)"
  },
  {
+  "dedup_key": "crd:116407",
+  "name": "WEALTH ENHANCEMENT ADVISORY SERVICES, LLC",
+  "payload": {
+   "dedup_key": "crd:116407",
+   "discovered_at": "2026-12-08",
+   "discovery_sources": [
+    "SEC IAPD / Form ADV (investment-adviser registration)"
+   ],
+   "hints": {
+    "city": "PLYMOUTH",
+    "country": "United States",
+    "state": "MN"
+   },
+   "identifiers": {
+    "crd": "116407"
+   },
+   "name": "WEALTH ENHANCEMENT ADVISORY SERVICES, LLC",
+   "raw": {
+    "crd": "116407",
+    "other_names": [
+     "WEALTH ENHANCEMENT ADVISORY SERVICES, LLC",
+     "RESERVE BY WEALTH ENHANCEMENT",
+     "WEALTH ENHANCEMENT GROUP, LLC",
+     "WEALTH ENHANCEMENT ADVISORY SERVICES, LLC",
+     "WEALTH ENHANCEMENT",
+     "THE RETIREMENT GROUP BY WEALTH ENHANCEMENT",
+     "RWA FAMILY OFFICE BY WEALTH ENHANCEMENT"
+    ],
+    "sec_number": "801-60749"
+   },
+   "source_class": "SEC IAPD / Form ADV (investment-adviser registration)",
+   "source_url": "https://adviserinfo.sec.gov/firm/summary/116407"
+  },
+  "source_class": "SEC IAPD / Form ADV (investment-adviser registration)"
+ },
+ {
   "dedup_key": "crd:118614",
   "name": "WEALTHHARBOR CAPITAL GROUP, LLC",
   "payload": {
