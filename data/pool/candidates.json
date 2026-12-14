@@ -95045,6 +95045,31 @@
   "source_class": "Curated directory / reference (Wikipedia, associations)"
  },
  {
+  "dedup_key": "qid:q142557071",
+  "name": "Beamonte Investments",
+  "payload": {
+   "dedup_key": "qid:q142557071",
+   "discovered_at": "2026-12-14",
+   "discovery_sources": [
+    "Curated directory / reference (Wikipedia, associations)"
+   ],
+   "hints": {
+    "country": "United States"
+   },
+   "identifiers": {
+    "qid": "Q142557071"
+   },
+   "name": "Beamonte Investments",
+   "raw": {
+    "qid": "Q142557071",
+    "via": "wikidata"
+   },
+   "source_class": "Curated directory / reference (Wikipedia, associations)",
+   "source_url": "http://www.wikidata.org/entity/Q142557071"
+  },
+  "source_class": "Curated directory / reference (Wikipedia, associations)"
+ },
+ {
   "dedup_key": "qid:q29954162",
   "name": "Bancard Group",
   "payload": {
