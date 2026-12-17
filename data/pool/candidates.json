@@ -17470,6 +17470,39 @@
   "source_class": "SEC IAPD / Form ADV (investment-adviser registration)"
  },
  {
+  "dedup_key": "crd:338077",
+  "name": "INNOVATION FAMILY OFFICE",
+  "payload": {
+   "dedup_key": "crd:338077",
+   "discovered_at": "2026-12-17",
+   "discovery_sources": [
+    "SEC IAPD / Form ADV (investment-adviser registration)"
+   ],
+   "hints": {
+    "city": "LOGAN",
+    "country": "United States",
+    "state": "UT"
+   },
+   "identifiers": {
+    "crd": "338077"
+   },
+   "name": "INNOVATION FAMILY OFFICE",
+   "raw": {
+    "crd": "338077",
+    "other_names": [
+     "INNOVATION FAMILY OFFICE",
+     "INNOVATION FAMILY OFFICE",
+     "WEALTH INNOVATION GROUP",
+     "INNOVATION WEALTH MANAGEMENT, LLC"
+    ],
+    "sec_number": null
+   },
+   "source_class": "SEC IAPD / Form ADV (investment-adviser registration)",
+   "source_url": "https://adviserinfo.sec.gov/firm/summary/338077"
+  },
+  "source_class": "SEC IAPD / Form ADV (investment-adviser registration)"
+ },
+ {
   "dedup_key": "crd:338122",
   "name": "XCEPTION FAMILY OFFICE",
   "payload": {
