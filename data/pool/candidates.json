@@ -19576,6 +19576,34 @@
   "source_class": "IRS 990-PF (ProPublica Nonprofit Explorer)"
  },
  {
+  "dedup_key": "ein:43-2645950",
+  "name": "Friends And Family Of The Randolph County Sheriffs Office",
+  "payload": {
+   "dedup_key": "ein:43-2645950",
+   "discovered_at": "2026-12-24",
+   "discovery_sources": [
+    "IRS 990-PF (ProPublica Nonprofit Explorer)"
+   ],
+   "hints": {
+    "city": "Huntsville",
+    "state": "MO"
+   },
+   "identifiers": {
+    "ein": "43-2645950"
+   },
+   "name": "Friends And Family Of The Randolph County Sheriffs Office",
+   "raw": {
+    "ein": "43-2645950",
+    "matched_query": "family office",
+    "ntee_code": "I60",
+    "subseccd": 3
+   },
+   "source_class": "IRS 990-PF (ProPublica Nonprofit Explorer)",
+   "source_url": "https://projects.propublica.org/nonprofits/organizations/432645950"
+  },
+  "source_class": "IRS 990-PF (ProPublica Nonprofit Explorer)"
+ },
+ {
   "dedup_key": "ein:45-4692968",
   "name": "Family Partners Of Hudson County",
   "payload": {
@@ -20636,6 +20664,34 @@
    },
    "source_class": "IRS 990-PF (ProPublica Nonprofit Explorer)",
    "source_url": "https://projects.propublica.org/nonprofits/organizations/874001353"
+  },
+  "source_class": "IRS 990-PF (ProPublica Nonprofit Explorer)"
+ },
+ {
+  "dedup_key": "ein:88-1204690",
+  "name": "Family Office Cross Border Alliance Inc",
+  "payload": {
+   "dedup_key": "ein:88-1204690",
+   "discovered_at": "2026-12-24",
+   "discovery_sources": [
+    "IRS 990-PF (ProPublica Nonprofit Explorer)"
+   ],
+   "hints": {
+    "city": "Los Angeles",
+    "state": "CA"
+   },
+   "identifiers": {
+    "ein": "88-1204690"
+   },
+   "name": "Family Office Cross Border Alliance Inc",
+   "raw": {
+    "ein": "88-1204690",
+    "matched_query": "family office",
+    "ntee_code": null,
+    "subseccd": 3
+   },
+   "source_class": "IRS 990-PF (ProPublica Nonprofit Explorer)",
+   "source_url": "https://projects.propublica.org/nonprofits/organizations/881204690"
   },
   "source_class": "IRS 990-PF (ProPublica Nonprofit Explorer)"
  },
