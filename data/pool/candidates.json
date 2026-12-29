@@ -95159,6 +95159,31 @@
   "source_class": "Curated directory / reference (Wikipedia, associations)"
  },
  {
+  "dedup_key": "qid:q143293903",
+  "name": "GACS Multi-Family Office",
+  "payload": {
+   "dedup_key": "qid:q143293903",
+   "discovered_at": "2026-12-29",
+   "discovery_sources": [
+    "Curated directory / reference (Wikipedia, associations)"
+   ],
+   "hints": {
+    "country": null
+   },
+   "identifiers": {
+    "qid": "Q143293903"
+   },
+   "name": "GACS Multi-Family Office",
+   "raw": {
+    "qid": "Q143293903",
+    "via": "wikidata"
+   },
+   "source_class": "Curated directory / reference (Wikipedia, associations)",
+   "source_url": "http://www.wikidata.org/entity/Q143293903"
+  },
+  "source_class": "Curated directory / reference (Wikipedia, associations)"
+ },
+ {
   "dedup_key": "qid:q29954162",
   "name": "Bancard Group",
   "payload": {
