@@ -18162,6 +18162,33 @@
   "source_class": "News / Press (GDELT)"
  },
  {
+  "dedup_key": "domain:businesstimes.com.sg",
+  "name": "Raffles Family Office",
+  "payload": {
+   "dedup_key": "domain:businesstimes.com.sg",
+   "discovered_at": "2026-12-30",
+   "discovery_sources": [
+    "News / Press (GDELT)"
+   ],
+   "hints": {
+    "from_headline": "MAS fines CIMB , CGSI , Raffles Family Office for regulatory breaches ; penalties total S$5 . 5 million"
+   },
+   "identifiers": {
+    "domain": "businesstimes.com.sg"
+   },
+   "name": "Raffles Family Office",
+   "raw": {
+    "article_title": "MAS fines CIMB , CGSI , Raffles Family Office for regulatory breaches ; penalties total S$5 . 5 million",
+    "domain": "businesstimes.com.sg",
+    "language": "English",
+    "seendate": "20261230T153000Z"
+   },
+   "source_class": "News / Press (GDELT)",
+   "source_url": "https://www.businesstimes.com.sg/companies-markets/mas-fines-cimb-cgsi-raffles-family-office-regulatory-breaches-penalties-total-s5-5-million"
+  },
+  "source_class": "News / Press (GDELT)"
+ },
+ {
   "dedup_key": "domain:calcuttanews.net",
   "name": "Indian Family Office",
   "payload": {
