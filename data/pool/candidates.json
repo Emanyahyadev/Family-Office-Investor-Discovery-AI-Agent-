@@ -95211,6 +95211,31 @@
   "source_class": "Curated directory / reference (Wikipedia, associations)"
  },
  {
+  "dedup_key": "qid:q143419873",
+  "name": "Vesper",
+  "payload": {
+   "dedup_key": "qid:q143419873",
+   "discovered_at": "2026-12-31",
+   "discovery_sources": [
+    "Curated directory / reference (Wikipedia, associations)"
+   ],
+   "hints": {
+    "country": null
+   },
+   "identifiers": {
+    "qid": "Q143419873"
+   },
+   "name": "Vesper",
+   "raw": {
+    "qid": "Q143419873",
+    "via": "wikidata"
+   },
+   "source_class": "Curated directory / reference (Wikipedia, associations)",
+   "source_url": "http://www.wikidata.org/entity/Q143419873"
+  },
+  "source_class": "Curated directory / reference (Wikipedia, associations)"
+ },
+ {
   "dedup_key": "qid:q29954162",
   "name": "Bancard Group",
   "payload": {
