@@ -1,9 +1,9 @@
 # Run History
 
-Generated: 2026-12-31 17:53 UTC  ·  source: `logs/operating/*-summary.json` (never hand-edited).
+Generated: 2026-12-31 23:14 UTC  ·  source: `logs/operating/*-summary.json` (never hand-edited).
 
 **1 operating-cycle run(s)** indexed.
 
 | Run | Tasks | Statuses | Escalated | Trace |
 |---|---|---|---|---|
-| `run-20261231T173833-865944` | 0 | - | 0 | /home/runner/work/Family-Office-Investor-Discovery-AI-Agent-/Family-Office-Investor-Discovery-AI-Agent-/logs/operating/run-20261231T173833-865944.jsonl |
+| `run-20261231T225941-808e44` | 0 | - | 0 | /home/runner/work/Family-Office-Investor-Discovery-AI-Agent-/Family-Office-Investor-Discovery-AI-Agent-/logs/operating/run-20261231T225941-808e44.jsonl |
