@@ -26496,6 +26496,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:at nxd family office|geo:?",
+  "name": "At NXD Family Office",
+  "payload": {
+   "dedup_key": "name:at nxd family office|geo:?",
+   "discovered_at": "2027-01-02",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Today we launch NXD Family Office. Founded to redefine the family office experience, offering an innovative and cost-effective approach to managing wealth and lifestyle. Established by seasoned… | Steve F."
+   },
+   "identifiers": {},
+   "name": "At NXD Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Today we launch NXD Family Office. Founded to redefine the family office experience, offering an innovative and cost-effective approach to managing wealth and lifestyle. Established by seasoned… | Steve F."
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.linkedin.com/posts/stevejfowler_today-we-launch-nxd-family-office-founded-activity-7289659911603408897-HjPx"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:at ogen family office|geo:?",
   "name": "At OGen Family Office",
   "payload": {
@@ -33901,6 +33924,52 @@
    "source_url": "https://allfamilyoffices.com/databases/direct-investment-single-family-offices"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:clarvit capital family office s family office|geo:?",
+  "name": "CLARVIT CAPITAL FAMILY OFFICE - S Family Office",
+  "payload": {
+   "dedup_key": "name:clarvit capital family office s family office|geo:?",
+   "discovered_at": "2027-01-02",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "CLARVIT CAPITAL FAMILY OFFICE - S Family Office Investment Firm"
+   },
+   "identifiers": {},
+   "name": "CLARVIT CAPITAL FAMILY OFFICE - S Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "CLARVIT CAPITAL FAMILY OFFICE - S Family Office Investment Firm"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://familyoffices.investinglists.com/firms/clarvit-capital-family-office"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:clarvit capital family office|geo:?",
+  "name": "Clarvit Capital Family Office",
+  "payload": {
+   "dedup_key": "name:clarvit capital family office|geo:?",
+   "discovered_at": "2027-01-02",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "CLARVIT CAPITAL FAMILY OFFICE - S Family Office Investment Firm"
+   },
+   "identifiers": {},
+   "name": "Clarvit Capital Family Office",
+   "raw": {
+    "query": "\"family office\" investment firm",
+    "title": "CLARVIT CAPITAL FAMILY OFFICE - S Family Office Investment Firm"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://familyoffices.investinglists.com/firms/clarvit-capital-family-office"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:classic family office|geo:?",
@@ -42714,6 +42783,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:era in wealth stewardship modern family office|geo:?",
+  "name": "Era in Wealth Stewardship The modern Family Office",
+  "payload": {
+   "dedup_key": "name:era in wealth stewardship modern family office|geo:?",
+   "discovered_at": "2027-01-02",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Today we launch NXD Family Office. Founded to redefine the family office experience, offering an innovative and cost-effective approach to managing wealth and lifestyle. Established by seasoned… | Steve F."
+   },
+   "identifiers": {},
+   "name": "Era in Wealth Stewardship The modern Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Today we launch NXD Family Office. Founded to redefine the family office experience, offering an innovative and cost-effective approach to managing wealth and lifestyle. Established by seasoned… | Steve F."
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.linkedin.com/posts/stevejfowler_today-we-launch-nxd-family-office-founded-activity-7289659911603408897-HjPx"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:eras holdings karkar family office|geo:?",
   "name": "ERAS Holdings The Karkar Family Office",
   "payload": {
@@ -45783,6 +45875,29 @@
    },
    "source_class": "Web search (Tavily)",
    "source_url": "https://yedabase.com/blog/what-is-a-13f-filing"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
+  "dedup_key": "name:faqs for collective family office|geo:?",
+  "name": "FAQs for Collective Family Office",
+  "payload": {
+   "dedup_key": "name:faqs for collective family office|geo:?",
+   "discovered_at": "2027-01-02",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Collective Family Office 13F Filing for Q1 2026 | 13Radar"
+   },
+   "identifiers": {},
+   "name": "FAQs for Collective Family Office",
+   "raw": {
+    "query": "\"family office\" 13F filer",
+    "title": "Collective Family Office 13F Filing for Q1 2026 | 13Radar"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.13radar.com/filer/collective-family-office/filings/q1-2026"
   },
   "source_class": "Web search (Tavily)"
  },
@@ -48908,6 +49023,29 @@
    "source_url": "https://www.greycourt.com/"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:founded to redefine family office|geo:?",
+  "name": "Founded to redefine the Family Office",
+  "payload": {
+   "dedup_key": "name:founded to redefine family office|geo:?",
+   "discovered_at": "2027-01-02",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Today we launch NXD Family Office. Founded to redefine the family office experience, offering an innovative and cost-effective approach to managing wealth and lifestyle. Established by seasoned… | Steve F."
+   },
+   "identifiers": {},
+   "name": "Founded to redefine the Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Today we launch NXD Family Office. Founded to redefine the family office experience, offering an innovative and cost-effective approach to managing wealth and lifestyle. Established by seasoned… | Steve F."
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.linkedin.com/posts/stevejfowler_today-we-launch-nxd-family-office-founded-activity-7289659911603408897-HjPx"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:founder and managing director of boreal family office|geo:?",
@@ -65250,6 +65388,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:marsal private wealth partners is a multi family office|geo:?",
+  "name": "Marsal Private Wealth Partners is a multi Family Office",
+  "payload": {
+   "dedup_key": "name:marsal private wealth partners is a multi family office|geo:?",
+   "discovered_at": "2027-01-02",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "10 new family offices launched since 2023 (2026) | YedaBase"
+   },
+   "identifiers": {},
+   "name": "Marsal Private Wealth Partners is a multi Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "10 new family offices launched since 2023 (2026) | YedaBase"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://yedabase.com/blog/new-family-offices"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:marsh supported family office|geo:?",
   "name": "Marsh supported the Family Office",
   "payload": {
@@ -69602,6 +69763,29 @@
    "source_url": "https://praxisrock.com/resources/investors/single-family-offices"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:nxd family office|geo:?",
+  "name": "NXD Family Office",
+  "payload": {
+   "dedup_key": "name:nxd family office|geo:?",
+   "discovered_at": "2027-01-02",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Today we launch NXD Family Office. Founded to redefine the family office experience, offering an innovative and cost-effective approach to managing wealth and lifestyle. Established by seasoned… | Steve F."
+   },
+   "identifiers": {},
+   "name": "NXD Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Today we launch NXD Family Office. Founded to redefine the family office experience, offering an innovative and cost-effective approach to managing wealth and lifestyle. Established by seasoned… | Steve F."
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.linkedin.com/posts/stevejfowler_today-we-launch-nxd-family-office-founded-activity-7289659911603408897-HjPx"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:ny detail and sources for witter family office|geo:?",
@@ -79815,6 +79999,29 @@
   "source_class": "Web search (EXA)"
  },
  {
+  "dedup_key": "name:services and costs a single family office|geo:?",
+  "name": "Services and Costs A single Family Office",
+  "payload": {
+   "dedup_key": "name:services and costs a single family office|geo:?",
+   "discovered_at": "2027-01-02",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Single Family Office: Structure, Services and Costs"
+   },
+   "identifiers": {},
+   "name": "Services and Costs A single Family Office",
+   "raw": {
+    "query": "\"single family office\"",
+    "title": "Single Family Office: Structure, Services and Costs"
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://pinerook.com/article/single-family-office"
+  },
+  "source_class": "Web search (Tavily)"
+ },
+ {
   "dedup_key": "name:services cresset private wealth management family office|geo:?",
   "name": "Services Cresset Private Wealth Management & Family Office",
   "payload": {
@@ -87171,6 +87378,29 @@
    "source_url": "https://masttro.com/insights/family-office-direct-investing"
   },
   "source_class": "Web search (EXA)"
+ },
+ {
+  "dedup_key": "name:today we launch nxd family office|geo:?",
+  "name": "Today we launch NXD Family Office",
+  "payload": {
+   "dedup_key": "name:today we launch nxd family office|geo:?",
+   "discovered_at": "2027-01-02",
+   "discovery_sources": [
+    "Web search (Tavily)"
+   ],
+   "hints": {
+    "from_headline": "Today we launch NXD Family Office. Founded to redefine the family office experience, offering an innovative and cost-effective approach to managing wealth and lifestyle. Established by seasoned… | Steve F."
+   },
+   "identifiers": {},
+   "name": "Today we launch NXD Family Office",
+   "raw": {
+    "query": "\"family office\" founded new",
+    "title": "Today we launch NXD Family Office. Founded to redefine the family office experience, offering an innovative and cost-effective approach to managing wealth and lifestyle. Established by seasoned… | Steve F."
+   },
+   "source_class": "Web search (Tavily)",
+   "source_url": "https://www.linkedin.com/posts/stevejfowler_today-we-launch-nxd-family-office-founded-activity-7289659911603408897-HjPx"
+  },
+  "source_class": "Web search (Tavily)"
  },
  {
   "dedup_key": "name:together family office|geo:?",
